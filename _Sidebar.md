@@ -1,7 +1,7 @@
 # Sidebar
 
 <details>
-<summary><strong> <a href="https://github.com/nus-cs2030/2021-s1/wiki/">Homr</a></strong> </summary>
+<summary><strong> <a href="https://github.com/nus-cs2030/2021-s1/wiki/">Home</a></strong> </summary>
 
 </details>
 
