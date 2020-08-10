@@ -1,0 +1,44 @@
+# Sidebar
+
+<details>
+<summary><strong> <a href="https://github.com/nus-cs2030/2021-s1/wiki/">Homr</a></strong> </summary>
+
+</details>
+
+<details>
+<summary><strong>Peer Learning</strong> </summary>
+
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Codecrunch-Contributions"> Codecrunch Contributions </a> <br />
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Piazza-Contributions"> Piazza Contributions </a> <br />
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Wiki-Contributions"> Wiki Contributions </a> <br />
+
+</details>
+
+<details>
+<summary><strong>Guides</strong> </summary>
+
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Setting-Up-Checkstyle"> Setting Up Checkstyle </a> <br />
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Setting-Up-Java"> Setting Up Java </a> <br />
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Setting-Up-MacVim"> Setting Up MacVim </a> <br />
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Setting-Up-Sunfire"> Setting Up Sunfire </a> <br />
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Setting-Up-Unix-For-Mac"> Setting Up Unix For Mac </a> <br />
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Setting-Up-Unix-For-Windows"> Setting Up Unix For Windows </a> <br />
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Setting-Up-Vim"> Setting Up Vim </a> <br />
+
+</details>
+
+<details>
+<summary><strong> <a href="https://github.com/nus-cs2030/2021-s1/wiki/CS2030-Contents">CS2030 Contents</a></strong> </summary>
+
+</details>
+
+<details>
+<summary><strong>Links</strong> </summary>
+
+<a href="https://www.comp.nus.edu.sg/~cs2030/style/"  target="_blank">CS2030 Java Style Guide</a><br/>
+<a href="https://www.comp.nus.edu.sg/~cs2030/javadoc/"  target="_blank">CS2030 Javadoc Specification</a><br/>
+<a href="https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html"  target="_blank">JDK 11 Download Link</a><br/>
+<a href="https://codecrunch.comp.nus.edu.sg/"  target="_blank">Codecrunch</a><br/>
+<a href="https://piazza.com/class/k54zo22zq1t2zc"  target="_blank">Piazza Forum</a><br/>
+
+</details>

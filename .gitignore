@@ -1,0 +1,5 @@
+*.sh
+*.py
+*.csv
+!.gitignore 
+!*.md
