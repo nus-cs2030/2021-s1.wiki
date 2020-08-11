@@ -4,6 +4,8 @@
 
 This only applies to Windows Users. <br/>
 
+You can get the recommended .vimrc file [here](https://github.com/nus-cs2030/2021-s1/blob/master/.vimrc)
+
 If you are a Mac User, you will most likely have Vim pre-installed. <br />
 
 If you wish to have MacVim Installed (similar functionality to gVim), please refer to <a href="https://github.com/nus-cs2030/2021-s1/wiki/Setting-Up-MacVim">here</a>!
