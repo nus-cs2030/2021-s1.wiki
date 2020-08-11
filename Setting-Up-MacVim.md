@@ -3,6 +3,9 @@
 <br>
 
 This only applies to Mac Users. <br/>
+
+You can get the recommended .vimrc file [here](https://github.com/nus-cs2030/2021-s1/blob/master/.vimrc)
+
 For Windows Users, please refer to <a href="https://github.com/nus-cs2030/2021-s1/wiki/Setting-Up-Vim">here</a>!
 
 1. Go to the homebrew website from [here](http://brew.sh) <br />
