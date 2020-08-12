@@ -2,11 +2,11 @@
 
 <br />
 
-![checkstyle_0](https://user-images.githubusercontent.com/42912708/89701867-b33cf280-d96d-11ea-80bf-341135400309.png)
+![checkstyle_files](https://user-images.githubusercontent.com/42912708/89979082-76406b00-dca1-11ea-8102-52340a924c4a.png)
 
 <br />
 
-1. Go to CS2030 Luminus and download the 2 files under Files > Miscellaneous:
+1. Go to our [Main Repository](https://github.com/nus-cs2030/2021-s1/) and download these 2 files under the `Miscellaneous` folder. 
 
 - `checkstyle-8.2-all.jar` - this provides the actual checkstyle program
 - `cs2030_checks.xml` - this provides the configuration file specifically for CS2030 for checkstyle
