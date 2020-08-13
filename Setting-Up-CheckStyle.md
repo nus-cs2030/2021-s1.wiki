@@ -2,14 +2,14 @@
 
 <br />
 
-![checkstyle_files](https://user-images.githubusercontent.com/42912708/89979082-76406b00-dca1-11ea-8102-52340a924c4a.png)
+1. Go to your Ubuntu or Mac Terminal and download the checkstyle jar file and the cs2030 xml file to prepare the setup for checkstyle. 
+The following 2 commands below downloads the required files 
 
-<br />
+```
+wget http://www.comp.nus.edu.sg/~cs2030/checkstyle-8.2-all.jar
+wget http://www.comp.nus.edu.sg/~cs2030/cs2030_checks.xml
 
-1. Go to our [Main Repository](https://github.com/nus-cs2030/2021-s1/) and download these 2 files under the `Miscellaneous` folder. 
-
-- `checkstyle-8.2-all.jar` - this provides the actual checkstyle program
-- `cs2030_checks.xml` - this provides the configuration file specifically for CS2030 for checkstyle
+```
 
 2. Make sure you place these 2 files in the **same directory** as your java files. 
 
