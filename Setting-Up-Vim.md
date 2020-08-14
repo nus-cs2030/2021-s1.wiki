@@ -1,5 +1,4 @@
 # Setting Up Vim
-
 <br>
 
 This only applies to Windows Users. <br/>
@@ -22,4 +21,28 @@ If you wish to have MacVim Installed (similar functionality to gVim), please ref
 
 ![vimGuide03](https://user-images.githubusercontent.com/42912708/89702136-395a3880-d970-11ea-8283-52803e8ee152.png)
 
-<br />
+## Working with .vimrc file
+
+After downloading the `.vimrc` file, 
+
+For **Windows Users** if you have followed the other guides closely in installing Vim, proceed to 
+
+> C:\Users\\[WIN_USERNAME]\AppData\Local\Packages\CanonicalGroupLimited.Ubuntu18.04onWindows_79rhkp1fndgsc\LocalState\rootfs\home\\[UBUNTU_USERNAME]
+
+Alternatively, `Win-Key + R` and type in `%appdata%` (case insensitive), and navigate to the path above.
+
+From there, copy the downloaded `.vimrc` file and place it into the path (image below for reference).
+
+![image](https://user-images.githubusercontent.com/46486515/90246180-98371a80-de66-11ea-9b1c-630983b2f8a6.png)
+
+If you encounter this error, `E488: Trailing characters: nocompatible^M` due to copying and pasting from the `.vimrc` source in this repository,
+
+![image](https://user-images.githubusercontent.com/46486515/90246285-dcc2b600-de66-11ea-88b5-358187643c18.png)
+
+Proceed to perform these steps (in the Command Line):
+1. `vim ~/.vimrc`, press Enter to go into the Vim Editor
+2. `:w! ++ff=unix` this command changes the file's (.vimrc) format to `unix`.
+
+[Conversion of File Formats (Stack Overflow)](https://stackoverflow.com/questions/82726/convert-dos-line-endings-to-linux-line-endings-in-vim)
+
+The error should have been removed after.
