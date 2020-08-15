@@ -35,7 +35,7 @@ From there, copy the downloaded `.vimrc` file and place it into the path (image 
 
 ![image](https://user-images.githubusercontent.com/46486515/90246180-98371a80-de66-11ea-9b1c-630983b2f8a6.png)
 
-If you encounter this error, `E488: Trailing characters: nocompatible^M` due to copying and pasting from the `.vimrc` source in this repository,
+If you encounter this error, `E488: Trailing characters: nocompatible^M` due to the line endings of Windows and Ubuntu being different **OR** copying and pasting from the `.vimrc` file in this repository into a self-created `.vimrc` file in your Ubuntu system,
 
 ![image](https://user-images.githubusercontent.com/46486515/90246285-dcc2b600-de66-11ea-88b5-358187643c18.png)
 
@@ -44,5 +44,3 @@ Proceed to perform these steps (in the Command Line):
 2. `:w! ++ff=unix` this command changes the file's (.vimrc) format to `unix`.
 
 [Conversion of File Formats (Stack Overflow)](https://stackoverflow.com/questions/82726/convert-dos-line-endings-to-linux-line-endings-in-vim)
-
-The error should have been removed after.
