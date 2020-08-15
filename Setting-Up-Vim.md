@@ -35,6 +35,10 @@ From there, copy the downloaded `.vimrc` file and place it into the path (image 
 
 ![image](https://user-images.githubusercontent.com/46486515/90246180-98371a80-de66-11ea-9b1c-630983b2f8a6.png)
 
+For **permissions denied** after executing `vim ~/.vimrc` (if you drag and drop the `.vimrc` file from this repository),
+
+Enter command `sudo chmod 777 ~/.vimrc` to give excess full access (Read, Write and Execute).
+
 If you encounter this error, `E488: Trailing characters: nocompatible^M` due to the line endings of Windows and Ubuntu being different **OR** copying and pasting from the `.vimrc` file in this repository into a self-created `.vimrc` file in your Ubuntu system,
 
 ![image](https://user-images.githubusercontent.com/46486515/90246285-dcc2b600-de66-11ea-88b5-358187643c18.png)
