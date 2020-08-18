@@ -76,3 +76,16 @@ What it does:
 - `apt update` asks `apt` to obtain the latest list of available packages from the Internet.
 - `sudo` performs `apt update` with a super-user's level permission. This command may ask you to enter your password.
   (Note: super-user means administrator in Unix).
+
+## JShell Related Issues 
+
+In the event that you are unable to edit sets of code in `Jshell`, you will need to setup its editor to vim. 
+As a result, please do either one of the two steps:
+
+1. `bash` shell: 
+add in the following line 
+`export JSHELLEDITOR=vim`
+
+2. `jshell`:
+Within your jshell program, run this command:
+`/set editor vim`
