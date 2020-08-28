@@ -32,6 +32,8 @@ From there, you should be able to see this screen.
 
 2. To then access the pe-nodes when they are up, do the same thing. Type in `ssh plabXXXX@peYYY` where XXXX and YYY are your userid and hostname given to you by the account slip respectively.
 
+**NOTE: You do not need to ssh from sunfire if you are connected to NUS wifi. From your local computer, you should be able to directly ssh into your plab account!!!** 
+
 ![SSH3](https://user-images.githubusercontent.com/42912708/89701978-dae08a80-d96e-11ea-825b-5a1c1bb69526.png)
 
 3. Once done, you are able to access the files.
