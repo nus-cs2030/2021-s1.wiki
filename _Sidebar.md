@@ -39,6 +39,7 @@
 <a href="https://www.comp.nus.edu.sg/~cs2030/style/"  target="_blank">CS2030 Java Style Guide</a><br/>
 <a href="https://www.comp.nus.edu.sg/~cs2030/javadoc/"  target="_blank">CS2030 Javadoc Specification</a><br/>
 <a href="https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html"  target="_blank">JDK 11 Download Link</a><br/>
+<a href="https://docs.oracle.com/en/java/javase/11/docs/api/index.html" target="_blank">JDK 11 API Docs</a><br/>
 <a href="https://codecrunch.comp.nus.edu.sg/"  target="_blank">Codecrunch</a><br/>
 <a href="https://piazza.com/class/k54zo22zq1t2zc"  target="_blank">Piazza Forum</a><br/>
 
