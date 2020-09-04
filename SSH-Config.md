@@ -2,7 +2,7 @@
 
 **All credit goes to my TA, DaeKoon, for showing this to our Lab Group.**
 
-To save time/effort accessing the PE nodes, you can create a config file to store your SSH options so you don't have to type the lengthy commands each time. You'll just need to key in `ssh cs2030plab` to connect to the nodes.
+To save time/effort accessing the PE nodes, you can create a config file to store your SSH options so you don't have to type the lengthy commands each time. You'll just need to key in `ssh cs2030plab` to connect to the PE nodes.
 
 ### Pre-requisites
 1. SOC Unix Account
