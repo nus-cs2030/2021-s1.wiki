@@ -25,6 +25,7 @@
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Setting-Up-Unix-For-Windows"> Setting Up Unix For Windows </a> <br />
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Setting-Up-Vim"> Setting Up Vim </a> <br />
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Setting-Up-Vim#working-with-vimrc-file"> Working with Vimrc File </a> <br /> 
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/SSH-Config"> Setting up SSH Config </a> <br />
 
 </details>
 
