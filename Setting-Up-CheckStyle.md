@@ -30,7 +30,7 @@ For example:
 java -jar ./checkstyle-8.35-all.jar -c ./cs2030_checks.xml Point.java Circle.java Square.java 
 ```
 
-## Shortcut to run Checkstyle (Windows and Mac)
+# Shortcut to run Checkstyle (Windows and Mac)
 
 <br />
 
