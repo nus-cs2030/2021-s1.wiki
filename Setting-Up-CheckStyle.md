@@ -44,19 +44,32 @@ Simply by creating [aliases](https://en.wikipedia.org/wiki/Alias_(command))!
 
 ### Windows/WSL
 
-```
-alias checkstyle="java -jar /[PATH_TO_FOLDER]/CS2030S/checkstyle/checkstyle-8.2-all.jar -c /[PATH_TO_FOLDER]/checkstyle/cs2030_checks.xml *.java"
-```
+Place the alias at the bottom of your `.bashrc` file or wherever you prefer.
 
-For my case on WSL, 
 ```
-/home/[USERNAME]/CS2030S/checkstyle/...
+1. Edit .bashrc file in vim
+vim ~/.bashrc
+
+2. Add alias to anywhere in the file and save it (w!)
+alias checkstyle="java -jar /[PATH_TO_FOLDER]/CS2030S/checkstyle/checkstyle-8.2-all.jar -c /[PATH_TO_FOLDER]/checkstyle/cs2030_checks.xml *.java"
+
+3. Read and execute the file
+source ~/.bashrc
 ```
 
 ### Mac
 
+Place the alias at the bottom of your `.bash_profile` file or wherever you prefer.
+
 ```
+1. Edit .bash_profile file in vim
+vim ~/.bash_profile
+
+2. Add alias to anywhere in the file and save it (w!)
 alias checkstyle="java -jar /Users/[MACBOOK_USERNAME]/[PATH_TO_FOLDER]/CS2030S/checkstyle/checkstyle-8.2-all.jar -c /Users/[MACBOOK_USERNAME]/[PATH_TO_FOLDER]/checkstyle/cs2030_checks.xml *.java"
+
+3. Read and execute the file
+source ~/.bash_profile
 ```
 
 <hr>
@@ -64,9 +77,5 @@ alias checkstyle="java -jar /Users/[MACBOOK_USERNAME]/[PATH_TO_FOLDER]/CS2030S/c
 Proceed to test it out with
 
 ```
-checkstyle *.java
-```
-or
-```
-checkstyle Point.java Circle.java
+checkstyle
 ```
