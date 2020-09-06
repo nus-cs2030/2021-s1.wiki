@@ -7,7 +7,7 @@
 
 <details>
 <summary><strong>Lecture 2 </strong> </summary>
-
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Lecture-2">Compile-time Vs Run-time</a>
 </details>
 
 <details>
