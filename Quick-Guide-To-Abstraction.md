@@ -29,3 +29,7 @@ An abstract class is mostly used to provide a base for subclasses to extend and 
 Abstraction can be achieved by using the abstract class to hide certain code implementations. 
 Java Abstract class is used to provide common method implementation to all the subclasses or to provide a default implementation.
 
+### References 
+1. [What is abstraction? ](https://stackify.com/oop-concept-abstraction/)
+2. [Abstract Class](https://www.journaldev.com/1582/abstract-class-in-java#:~:text=Java%20Abstract%20class%20can%20implement,it%20has%20main()%20method.)
+
