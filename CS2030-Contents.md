@@ -12,7 +12,7 @@
 
 <details>
 <summary><strong>Lecture 3 </strong> </summary>
-
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Lecture-3">Quick Guide to Abstraction</a>
 </details>
 
 <details>
