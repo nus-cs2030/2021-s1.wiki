@@ -31,6 +31,7 @@
 <details>
 <summary><strong> <a href="https://github.com/nus-cs2030/2021-s1/wiki/CS2030-Contents">CS2030 Contents</a></strong> </summary>
 
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Lecture-2"  target="_blank">compile-run vs run-time summary</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Quick-Guide-To-Abstraction"  target="_blank">Quick Guide To Abstraction</a><br/>
 
 </details>
