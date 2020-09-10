@@ -2,7 +2,7 @@
 
 <details>
 <summary><strong>Lecture 1 </strong> </summary>
-
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Lecture-1-Summary">Lecture 1 Summary</a>
 </details>
 
 <details>
