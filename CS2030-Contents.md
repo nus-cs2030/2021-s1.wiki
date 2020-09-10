@@ -7,12 +7,12 @@
 
 <details>
 <summary><strong>Lecture 2 </strong> </summary>
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Lecture-2">Compile-time Vs Run-time</a>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Compile-time-vs-Run-time-Summary">Compile-time Vs Run-time</a>
 </details>
 
 <details>
 <summary><strong>Lecture 3 </strong> </summary>
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Lecture-3">Quick Guide to Abstraction</a>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Quick-Guide-To-Abstraction">Quick Guide to Abstraction</a>
 </details>
 
 <details>
