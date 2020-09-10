@@ -17,7 +17,7 @@
 
 <details>
 <summary><strong>Lecture 4 </strong> </summary>
-
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Generics-and-Variance-of-Types"   target="_blank">Generics and Variance of Types</a><br/>
 </details>
 
 <details>
