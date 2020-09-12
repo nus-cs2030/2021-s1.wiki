@@ -12,7 +12,8 @@
 
 <details>
 <summary><strong>Lecture 3 </strong> </summary>
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Quick-Guide-To-Abstraction">Quick Guide to Abstraction</a> </br>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Quick-Guide-To-Abstraction">Quick Guide to Abstraction</a>
+<br/>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Interfaces">Interfaces</a>
 </details>
 
