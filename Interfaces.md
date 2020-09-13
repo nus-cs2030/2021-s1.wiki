@@ -58,14 +58,14 @@ public class Main {
         p.eat();
         d.eat();
 
-        p.fireCannon();
-        d.fireCannon();
+        p.fly();
+        d.fly();
     }
 }
 
 Output: 
     pig eating
     dog eating
-    pig firing cannon
-    dog firing cannon
+    pig flying
+    dog flying
 ```
