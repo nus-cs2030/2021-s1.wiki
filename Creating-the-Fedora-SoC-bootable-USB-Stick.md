@@ -96,6 +96,8 @@ If you get an error saying "Fedora Media Writer can’t be opened because Apple 
 ### Selecting Options
 To select the Fedora-SoC ISO file you downloaded previously, click "Custom image".
 
+> Make sure you download the Mac version of the ISO
+
 ![](images/fmw_first.png)
 
 Locate and select the appropriate ISO file and click "Open" in the top right corner of the window.
@@ -117,7 +119,7 @@ The ISO will now be written to your USB stick, and the progress bar in Fedora Me
 
 When Fedora Media Writer has finished writing the USB stick, the Status bar will be red filled and the word "Finished!" will appear in the center. Select CLOSE to complete the write process. Your USB stick is ready.
 
-![](images/fmw_fiished.png)
+![](images/fmw_finished.png)
 
 Now, you will need to [boot into the Fedora-SoC ISO using the bootable USB stick you just created.](https://github.com/nus-cs2030/2021-s1/wiki/Booting-Fedora-SoC-from-the-bootable-USB)
 
@@ -139,7 +141,7 @@ To select the Fedora-SoC ISO file you downloaded previously, click "Custom image
 
 Locate and select the appropriate ISO file and click "Open".
 
-![](images/fmw_select_iso.png)
+// insert linux select ISO
 
 ### Initiating the Write Process
 Insert your USB stick into your machine and select that USB stick in the dropdown menu.
@@ -156,6 +158,6 @@ The ISO will now be written to your USB stick, and the progress bar in Fedora Me
 
 When Fedora Media Writer has finished writing the USB stick, the Status bar will be red filled and the word "Finished!" will appear in the center. Select CLOSE to complete the write process. Your USB stick is ready.
 
-![](images/fmw_fiished.png)
+![](images/fmw_finished.png)
 
 Now, you will need to boot into the Fedora-SoC ISO using the bootable USB stick you just created.
