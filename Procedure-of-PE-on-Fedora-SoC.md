@@ -24,7 +24,7 @@ If you have any issues and you are using a Mac, please report them [here](https:
 
 You will asked to enter your password to connect to the VPN. Enter your NUSNET password and press Enter.
 
-_DISCLAIMER: Your password will not be recorded, it will be directly uploaded to the authentication server._
+> DISCLAIMER: Your password will not be recorded, it will be directly uploaded to the authentication server.
 
 **If you are not connected to the Internet:**
 
