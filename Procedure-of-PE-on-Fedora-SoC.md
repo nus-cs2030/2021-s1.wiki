@@ -69,9 +69,9 @@ Then, you will be asked to enter your plab password.
 
 // insert screenshot of plab pw
 
-**NOTE**: After entering your password, the PE will automatically begin.
+> After entering your password, the PE will automatically begin.
 
-> Your screen will be recorded during the PE
+> DISCLAIMER: Your screen will be recorded during the PE for invigilation purposes.
 
 ### Ending the PE
 When you are done with the PE, enter `end-pe` to stop the PE.
