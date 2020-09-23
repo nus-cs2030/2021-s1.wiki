@@ -71,6 +71,8 @@ Then, you will be asked to enter your plab password.
 
 **NOTE**: After entering your password, the PE will automatically begin.
 
+> Your screen will be recorded during the PE
+
 ### Ending the PE
 When you are done with the PE, enter `end-pe` to stop the PE.
 
