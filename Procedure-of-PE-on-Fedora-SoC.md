@@ -8,13 +8,13 @@ First, you will be prompted to log in. Log in with `CS2030`.
 
 Next, you need to choose a font size. Test out any integer from 0 - 8 and enter `q` when you are done.
 
-// insert screenshot of choosing font size
+![](images/fedora_font_size.png)
 
 Then, you will be asked to enter your NUSNET id `E0XXXXXX` (the 'E' has to be in uppercase).
 
 After entering, you will be asked to double check your NUSNET id, enter `y` if it is correct, and `N` if it is wrong.
 
-// insert screenshot of double check
+![](images/fedora_nusnet.png)
 
 If you have any issues and you are using a Mac, please report them [here](https://forms.gle/VoVNnxq6hvbbYnq87)
 
@@ -23,6 +23,8 @@ If you have any issues and you are using a Mac, please report them [here](https:
 **If you are already connected to the Internet:**
 
 You will asked to enter your password to connect to the VPN. Enter your NUSNET password and press Enter.
+
+![](images/fedora_vpn.png)
 
 > DISCLAIMER: Your password will not be recorded, it will be directly uploaded to the authentication server.
 
@@ -63,11 +65,9 @@ If successful, you are now connected to internet and NUS SoC VPN! Press ESC twic
 ### Beginning the PE
 You will then be asked to enter your plab account and server `plabXXXX@peYYY`.
 
-// insert screenshot of plab account
-
 Then, you will be asked to enter your plab password.
 
-// insert screenshot of plab pw
+![](images/fedora_plab.png)
 
 > After entering your password, the PE will automatically begin.
 
@@ -82,11 +82,9 @@ Your files will then be automatically uploaded for you.
 
 You will receive the message below when the upload is complete.
 
-// insert upload complete screenshot
+![](images/fedora_upload.png)
 
 You can use `check-submission` to get a QR code for your submission.
-
-// insert qr code screenshot
 
 Enter `exit` to exit the ssh. Then you may power off your machine.
 
