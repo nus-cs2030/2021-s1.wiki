@@ -50,7 +50,7 @@ Select NUSSTU-SoC and press Enter.
 
 You will be prompted for a password. Enter your NUSNET password and press Enter.
 
-_DISCLAIMER: Your password will not be recorded, it will be directly uploaded to the authentication server._
+> DISCLAIMER: Your password will not be recorded, it will be directly uploaded to the authentication server.
 
 ![](images/nmtui_vpn_pw.png)
 
