@@ -70,7 +70,7 @@ The ISO will now be written to your USB stick, and the progress bar in Rufus wil
 
 When Rufus has finished writing the USB stick, the Status bar will be green filled and the word READY will appear in the center. Select CLOSE to complete the write process. Your USB stick is ready.
 
-Now, you will need to [boot into the Fedora-SoC ISO using the bootable USB stick you just created.](https://github.com/eric-vader/Fedora-SoC/wiki/Booting-Fedora-SoC-from-the-bootable-USB)
+Now, you will need to [boot into the Fedora-SoC ISO using the bootable USB stick you just created.](https://github.com/nus-cs2030/2021-s1/wiki/Booting-Fedora-SoC-from-the-bootable-USB)
 
 ## MacOS
 Refer to the following steps to create a Fedora-SoC USB stick from MacOS.
@@ -116,7 +116,7 @@ When Fedora Media Writer has finished writing the USB stick, the Status bar will
 
 ![](images/fmw_fiished.png)
 
-Now, you will need to [boot into the Fedora-SoC ISO using the bootable USB stick you just created.](https://github.com/eric-vader/Fedora-SoC/wiki/Booting-Fedora-SoC-from-the-bootable-USB)
+Now, you will need to [boot into the Fedora-SoC ISO using the bootable USB stick you just created.](https://github.com/nus-cs2030/2021-s1/wiki/Booting-Fedora-SoC-from-the-bootable-USB)
 
 ## Linux
 Refer to the following steps to create a Fedora-SoC USB stick from a Linux distribution.
