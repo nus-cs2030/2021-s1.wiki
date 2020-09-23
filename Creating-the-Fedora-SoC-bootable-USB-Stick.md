@@ -1,5 +1,7 @@
 This page will explain how you can install Fedora-SoC on a bootable USB Stick.
 
+> The use of Virtual Machines (VMs) are strictly prohibited. You will not be able to boot using a VM.
+
 Fedora-SoC is bootable from a USB stick. That is, all you need to do to run Fedora-SoC, is to plug in the stick into your computer, boot into that USB, and you're done!
 
 Creating a bootable Fedora-SoC USB stick from Microsoft Windows, Apple's MacOS or any distribution of Linux is very simple. All you need are:
