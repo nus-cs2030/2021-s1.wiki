@@ -17,9 +17,9 @@ Refer to the following sections below based on your operating system.
 
 **NOTE:** There are existing problems with MacOS, it is recommended to use a Windows PC if you have one.
 
-* [Windows](https://github.com/eric-vader/Fedora-SoC/wiki/Creating-the-Fedora-SoC-bootable-USB-Stick#windows)
-* [MacOS](https://github.com/eric-vader/Fedora-SoC/wiki/Creating-the-Fedora-SoC-bootable-USB-Stick#macos)
-* [Linux](https://github.com/eric-vader/Fedora-SoC/wiki/Creating-the-Fedora-SoC-bootable-USB-Stick#linux)
+* [Windows](https://github.com/nus-cs2030/2021-s1/wiki/Creating-the-Fedora-SoC-bootable-USB-Stick#windows)
+* [MacOS](https://github.com/nus-cs2030/2021-s1/wiki/Creating-the-Fedora-SoC-bootable-USB-Stick#macos)
+* [Linux](https://github.com/nus-cs2030/2021-s1/wiki/Creating-the-Fedora-SoC-bootable-USB-Stick#linux)
 
 ## Windows
 Refer to the following steps to create a Fedora-SoC USB stick from Windows 7 or later.
@@ -35,20 +35,20 @@ Insert your USB stick into your machine.
 
 Within Rufus, select your USB stick under the "Devices" selection menu. **Ensure that you have selected the right device**.
 
-![](images/rufus_select_device.png)
+![rufus_select_device](https://user-images.githubusercontent.com/65395269/94101321-2dfc9700-fe62-11ea-8366-3a25cbfc9b3b.png)
 
 ### Selecting Options
 To select the Fedora-SoC ISO file you downloaded previously, click the SELECT to the right of “Boot selection”.
 
-![](images/rufus_boot_select.png)
+![rufus_boot_select](https://user-images.githubusercontent.com/65395269/94101315-2ccb6a00-fe62-11ea-9239-5052743c5dd6.png)
 
 Locate and select the appropriate ISO file and click on Open.
 
-![](images/rufus_select_iso.png)
+![rufus_select_iso](https://user-images.githubusercontent.com/65395269/94101323-2e952d80-fe62-11ea-8e18-576b0fadfa59.png)
 
 The Volume label will be updated to reflect the ISO selected.
 
-![](images/rufus_final.png)
+![rufus_final](https://user-images.githubusercontent.com/65395269/94101316-2ccb6a00-fe62-11ea-8deb-55b504d1ef92.png)
 
 The default selections for Partition scheme (MBR) and Target system (BIOS (or UEFI-CSM)) are appropriate. Likewise, the defaults for File system (FAT32) and Cluster size (4096MB) is just fine too. Leave them as-is.
 
@@ -57,21 +57,21 @@ Click START to initiate the write process.
 
 You may be alerted that Rufus requires additional files to complete writing the ISO. If this dialog box appears, select Yes to continue.
 
-![](images/rufus_additional.png)
+![rufus_additional](https://user-images.githubusercontent.com/65395269/94101311-2c32d380-fe62-11ea-9005-64e59146fc14.png)
 
 You will then be alerted that Rufus has detected that the Fedora-SoC ISO is an ISOHybrid image. This means the same image file can be used as the source for both a DVD and a USB stick without requiring conversion.
 
 Select Write in DD Image mode and click OK to continue.
 
-![](images/rufus_iso_image.png)
+![rufus_iso_image](https://user-images.githubusercontent.com/65395269/94101318-2d640080-fe62-11ea-8532-7d87396af439.png)
 
 Rufus will also warn you that all data on your selected USB stick is about to be destroyed. This is a good moment to double check you’ve selected the correct device before clicking OK when you’re confident you have.
 
-![](images/rufus_warning.png)
+![rufus_warning](https://user-images.githubusercontent.com/65395269/94101324-2f2dc400-fe62-11ea-9992-866d8ec9cfcd.png)
 
 The ISO will now be written to your USB stick, and the progress bar in Rufus will give you some indication of where you are in the process. With a reasonably modern machine, this should take around 10 minutes. Total elapsed time is shown in the lower right corner of the Rufus window.
 
-![](images/rufus_progress.png)
+![rufus_progress](https://user-images.githubusercontent.com/65395269/94101319-2dfc9700-fe62-11ea-8fa3-33ab1390614e.png)
 
 When Rufus has finished writing the USB stick, the Status bar will be green filled and the word READY will appear in the center. Select CLOSE to complete the write process. Your USB stick is ready.
 
@@ -85,11 +85,11 @@ Fedora Media Writer is "..._an easy way to make bootable USB media to install Fe
 
 Head over to the [Fedora official download page](https://getfedora.org/en/workstation/download/) and download Fedora Media Writer for MacOS.
 
-![](images/fmw_download.png)
+![fmw_download](https://user-images.githubusercontent.com/65395269/94101271-22a96b80-fe62-11ea-9dc7-efffe9e0c227.png)
 
 Open the .dmg file and copy the Fedora Media Writer file into your applications folder.
 
-![](images/fmw_application.png)
+![fmw_application](https://user-images.githubusercontent.com/65395269/94101270-2210d500-fe62-11ea-9bf9-b3ffa325531e.png)
 
 Right-click the Fedora Media Writer application and click "Open".
 
@@ -100,11 +100,11 @@ To select the Fedora-SoC ISO file you downloaded previously, click "Custom image
 
 > Make sure you download the Mac version of the ISO
 
-![](images/fmw_first.png)
+![fmw_first](https://user-images.githubusercontent.com/65395269/94101275-23420200-fe62-11ea-8adb-e063def737e8.png)
 
 Locate and select the appropriate ISO file and click "Open" in the top right corner of the window.
 
-![](images/fmw_select_iso.png)
+![fmw_select_iso](https://user-images.githubusercontent.com/65395269/94101279-23da9880-fe62-11ea-80ff-4b60db49e2eb.png)
 
 ### Initiating the Write Process
 Insert your USB stick into your machine and select that USB stick in the dropdown menu.
@@ -113,15 +113,15 @@ All data on your selected USB stick is about to be destroyed. This is a good mom
 
 When you’re confident you have selected to correct device, click on the red "Write to Disk" button.
 
-![](images/fmw_ready.png)
+![fmw_ready](https://user-images.githubusercontent.com/65395269/94101278-23da9880-fe62-11ea-9762-06e59a2c9537.png)
 
 The ISO will now be written to your USB stick, and the progress bar in Fedora Media Writer will give you some indication of where you are in the process.
 
-![](images/fmw_writing.png)
+![fmw_writing](https://user-images.githubusercontent.com/65395269/94101280-24732f00-fe62-11ea-9236-510450714eb4.png)
 
 When Fedora Media Writer has finished writing the USB stick, the Status bar will be red filled and the word "Finished!" will appear in the center. Select CLOSE to complete the write process. Your USB stick is ready.
 
-![](images/fmw_finished.png)
+![fmw_finished](https://user-images.githubusercontent.com/65395269/94101272-22a96b80-fe62-11ea-8b33-2e7ec96bba23.png)
 
 Now, you will need to [boot into the Fedora-SoC ISO using the bootable USB stick you just created.](https://github.com/nus-cs2030/2021-s1/wiki/Booting-Fedora-SoC-from-the-bootable-USB)
 
@@ -139,7 +139,7 @@ Open your terminal and run the command `sudo mediawriter`
 ### Selecting Options
 To select the Fedora-SoC ISO file you downloaded previously, click "Custom image".
 
-![](images/fmw_first.png)
+![fmw_first](https://user-images.githubusercontent.com/65395269/94101275-23420200-fe62-11ea-8adb-e063def737e8.png)
 
 Locate and select the appropriate ISO file and click "Open".
 
@@ -152,14 +152,14 @@ All data on your selected USB stick is about to be destroyed. This is a good mom
 
 When you’re confident you have selected to correct device, click on the red "Write to Disk" button.
 
-![](images/fmw_ready.png)
+![fmw_ready](https://user-images.githubusercontent.com/65395269/94101278-23da9880-fe62-11ea-9762-06e59a2c9537.png)
 
 The ISO will now be written to your USB stick, and the progress bar in Fedora Media Writer will give you some indication of where you are in the process.
 
-![](images/fmw_writing.png)
+![fmw_writing](https://user-images.githubusercontent.com/65395269/94101280-24732f00-fe62-11ea-9236-510450714eb4.png)
 
 When Fedora Media Writer has finished writing the USB stick, the Status bar will be red filled and the word "Finished!" will appear in the center. Select CLOSE to complete the write process. Your USB stick is ready.
 
-![](images/fmw_finished.png)
+![fmw_finished](https://user-images.githubusercontent.com/65395269/94101272-22a96b80-fe62-11ea-8b33-2e7ec96bba23.png)
 
 Now, you will need to boot into the Fedora-SoC ISO using the bootable USB stick you just created.
