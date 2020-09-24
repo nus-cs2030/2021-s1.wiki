@@ -12,25 +12,25 @@ Insert your bootable USB stick into your machine.
 
 Go to the power menu. While holding down the "Shift" key, click "Restart". 
 
-![](images/shift_while_restart.png)
+![shift_while_restart](https://user-images.githubusercontent.com/65395269/94101326-305ef100-fe62-11ea-9fba-ff4c0ae0e120.png)
 
 Hold the "Shift" key until you see the UEFI boot menu then select **Use a device**
 
-![](images/use_a_device.png)
+![use_a_device](https://user-images.githubusercontent.com/65395269/94101332-31901e00-fe62-11ea-93d4-e67012d94cd5.png)
 
 Choose the USB stick to load Fedora SoC.
 
-![](images/select_usb_uefi.png)
+![select_usb_uefi](https://user-images.githubusercontent.com/65395269/94101325-2fc65a80-fe62-11ea-9d2a-77095f8eba2c.png)
 
 ### Booting Fedora SoC
 
 Use the arrow keys to select "Start Fedora Soc".
 
-![](images/start_fedora_soc.png)
+![start_fedora_soc](https://user-images.githubusercontent.com/65395269/94101330-30f78780-fe62-11ea-8e3a-bb7a92787cf0.png)
 
 And you've successfully booted into Fedora SoC!
 
-Now, follow [this guide](https://github.com/eric-vader/Fedora-SoC/wiki/Connecting-to-Internet-using-nmtui) to start up the PE on Fedora SoC.
+Now, follow [this guide](https://github.com/nus-cs2030/2021-s1/wiki/Procedure-of-PE-on-Fedora-SoC) to start up the PE on Fedora SoC.
 
 ## Mac
 Refer to the following steps to boot Fedora SoC from the bootable USB stick on a Mac.
@@ -42,11 +42,11 @@ Turn on your Mac, then press and hold Command (⌘)-R immediately after you see 
 
 This will cause your Mac to start up from macOS Recovery.
 
-![](images/mac_recovery.png)
+![mac_recovery](https://user-images.githubusercontent.com/65395269/94101281-250bc580-fe62-11ea-8fa7-4a18823efd9c.png)
 
 When the macOS Utilities window opens, choose Utilities > Startup Security Utility from the menu bar.
 
-![](images/mac_utility_menu.png)
+![mac_utility_menu](https://user-images.githubusercontent.com/65395269/94101289-263cf280-fe62-11ea-93fc-070ad0bb38d6.png)
 
 When you're asked to authenticate, click "Enter macOS Password", then choose an administrator account and enter its password.
 
@@ -54,7 +54,7 @@ Under the Secure Boot section, **check the "No Security" option**.
 
 Under the External Boot section, **check the "Allowing booting from external media" option**.
 
-![](images/mac_security.png)
+![mac_security](https://user-images.githubusercontent.com/65395269/94101283-250bc580-fe62-11ea-8b63-9670d39a4e64.png)
 
 Once done, close Startup Security Utility. 
 
@@ -65,14 +65,14 @@ Restart your machine and immediately press and hold the Option key until the Sta
 
 Select the **right-most drive, not Fedora Media**. 
 
-![](images/mac_startup_manager.png)
+![mac_startup_manager](https://user-images.githubusercontent.com/65395269/94101287-25a45c00-fe62-11ea-8816-d110ba6ce68f.png)
 
 ### Booting Fedora SoC
 
 Use the arrow keys to select "Start Fedora Soc".
 
-![](images/start_fedora_soc.png)
+![start_fedora_soc](https://user-images.githubusercontent.com/65395269/94101330-30f78780-fe62-11ea-8e3a-bb7a92787cf0.png)
 
 And you've successfully booted into Fedora SoC!
 
-Now, follow [this guide](https://github.com/eric-vader/Fedora-SoC/wiki/Connecting-to-Internet-using-nmtui) to start up the PE on Fedora SoC.
+Now, follow [this guide](https://github.com/nus-cs2030/2021-s1/wiki/Procedure-of-PE-on-Fedora-SoC) to start up the PE on Fedora SoC.
