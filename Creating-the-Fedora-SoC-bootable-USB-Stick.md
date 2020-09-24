@@ -15,7 +15,7 @@ Before you begin, **create a backup of the files in your USB stick, as your USB 
 
 Refer to the following sections below based on your operating system.
 
-**NOTE:** There are existing problems with MacOS, it is recommended to use a Windows PC if you have one.
+> NOTE: There are existing problems with MacOS, it is recommended to use a Windows PC if you have one.
 
 * [Windows](https://github.com/nus-cs2030/2021-s1/wiki/Creating-the-Fedora-SoC-bootable-USB-Stick#windows)
 * [MacOS](https://github.com/nus-cs2030/2021-s1/wiki/Creating-the-Fedora-SoC-bootable-USB-Stick#macos)
