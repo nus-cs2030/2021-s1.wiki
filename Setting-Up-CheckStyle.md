@@ -42,9 +42,12 @@ Simply by creating [aliases](https://en.wikipedia.org/wiki/Alias_(command))!
 
 2. Navigate to the folder that you created with the 2 items inside and enter `pwd` to print the current directory to fit into `PATH_TO_FOLDER`.
 
+3. Edit your terminal setting file. 
+
 ### Windows/WSL
 
 Place the alias at the bottom of your `.bashrc` file or wherever you prefer.
+(If you are using `zsh`, replace `.bashrc` below with `.zshrc`.)
 
 ```
 1. Edit .bashrc file in vim
