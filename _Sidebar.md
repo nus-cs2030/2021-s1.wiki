@@ -61,4 +61,6 @@
 <details>
 <summary><strong>Memes For The Meme People</strong> </summary>
 
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Intro-to-the-CS2030-Meme-Wiki"  target="_blank">Intro to the CS2030 Meme Wiki</a><br/>
+
 </details>
