@@ -8,6 +8,8 @@ Below is a surreal meme that describes the great surreality of being in CS2030(S
 
 ![](https://user-images.githubusercontent.com/69678785/94440737-8c17da00-01d4-11eb-8802-216752a8950c.png)
 
-## Memes For CS2030S
-
-## Memes For Other Mods
+Meme contributions can be made under the following categories:
+* Memes for CS2030S
+* Memes for Other Computing Mods
+* Memes for Other Faculty Mods
+* NUS Memes
