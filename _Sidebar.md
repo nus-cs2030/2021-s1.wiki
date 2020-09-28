@@ -57,3 +57,8 @@
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Procedure-of-PE-on-Fedora-SoC"  target="_blank">Procedure of PE on Fedora SoC</a><br/>
 
 </details>
+
+<details>
+<summary><strong>Memes For The Meme People</strong> </summary>
+
+</details>
