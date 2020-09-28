@@ -8,6 +8,11 @@ Below is a surreal meme that describes the great surreality of being in CS2030(S
 
 ![](https://user-images.githubusercontent.com/69678785/94440737-8c17da00-01d4-11eb-8802-216752a8950c.png)
 
+## Contribution Guidelines
+* No Copyright Infringement. If you want to share a good meme that was found elsewhere, provide links on Telegram instead.
+* You may use online meme generators. However, please leave the watermarks in so we know where to create memes.
+* No Offensive Memes. If your meme is degrading (or can be seen as degrading) towards any real-life individual, group, city, country etc., it's not a good idea to post it here.
+
 ## User Contributions
 Meme contributions can be made under the following categories:
 * Memes for CS2030S
