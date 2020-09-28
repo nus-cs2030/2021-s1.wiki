@@ -12,7 +12,7 @@ Below is a surreal meme that describes the great surreality of being in CS2030(S
 * All Memes posted must be original. You may use online templates, but the captioning and description needs to be done by you.
 * If you use online meme generators, please leave the watermarks in so we know where to create memes.
 * If you want to share a good meme that was found elsewhere, provide links on Telegram instead.
-* No Offensive Memes. If your meme is degrading (or can be seen as degrading) towards any real-life individual, group, city, country etc., it's not a good idea to post it here.
+* No Offensive Memes. If your meme pokes fun towards any real-life individual, group, city, country etc., it's not a good idea to post it here.
 * No vulgar language. This Meme Wiki is part of the official CS2030 Github repository. Professionalism has to be maintained here.
 
 To sum it up: Have fun with the memes, but do so in a thoughtful manner.
