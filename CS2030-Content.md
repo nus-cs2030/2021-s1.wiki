@@ -1,0 +1,1 @@
+[CS2030S Notes](https://github.com/nus-cs2030/2021-s1/wiki/CS2030S-Notes-(Cheatsheet))
