@@ -331,7 +331,7 @@ public static void addGrandChildren(List<? super GrandChildClass> grandChildren)
 ***
 
 # Covariance and Contravariance
-Is a List<Cat> a List<Animal>? The answer is no, and here's why:
+Is a List < Cat > a List < Animal > ? The answer is no, and here's why:
 ```
 List<Cat> cats = new List<Cat>();
 List<Animal> animals = cats;
