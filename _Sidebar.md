@@ -34,7 +34,7 @@
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Compile-time-vs-Run-time-Summary"  target="_blank">Compile-run vs Run-time Summary</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Quick-Guide-To-Abstraction"  target="_blank">Quick Guide To Abstraction</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Generics-and-Variance-of-Types"   target="_blank">Generics and Variance of Types</a><br/>
-
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/CS2030S-Notes-(Cheatsheet)"   target="_blank">CS2030S Notes</a><br/>
 </details>
 
 <details>
