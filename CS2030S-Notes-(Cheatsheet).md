@@ -10,14 +10,14 @@ Hello all! I was wildly confused about these topics when they were first introdu
 
 # [Immutable Objects in Java](https://www.baeldung.com/java-immutable-object)
 An immutable object is an object whose internal state remains constant after it has been entirely created. This means that the public API of an immutable object guarantees us that it will behave in the same way during its lifetime. An example of mutability (can change) is:
-```
+```java
 String name = "i love cs2030?";
 String newName = name.replace("?", "!");
 ```
 In immutability, we shouldn't be able to change (set) the internal state of the object, we should only have read-only (get) methods. 
 
 One way we can enforce immutability is by using the **final** keyword. Variables are mutable by default so by using the final keyword, the compiler will prevent us from changing the value of that variable. In CS2030, we have to use the final keyword when declaring immutable objects:
-```
+```java
 class Student {
     private final String name;
     private final int age;
@@ -79,7 +79,7 @@ This Java OOP concept lets programmers use the same word to mean different thing
 # [SOLID Object-Oriented Design Principles](https://www.jrebel.com/blog/solid-principles-in-java)
 <details>
 <summary>Single Responsibility Principle</summary>
-A class should have one, and only one, reason to change. This means that every class, or similar structure, should have only one job to do. Everything in the class should be related to that single purpose, no that your classes should only contain one method or property. 
+A class should have one, and only one, reason to change. This means that every class, or similar structure, should have only one job to do. Everything in the class should be related to that single purpose, not that your classes should only contain one method or property. 
 
 </details>
 
@@ -115,7 +115,7 @@ Make fine grained interfaces that are client specific. The Interface Segregation
 <summary>Dependency Inversion Principle</summary>
 Depend on abstractions, not on concretions. DIP also allows us to test things in isolation, details like database are plugins to our system. For example: 
 
-```
+```java
 public interface Reader { 
     char getchar(); 
 }
@@ -151,7 +151,7 @@ public Printer implements Writer { ... }
 
 ## Example of Inheritance
 
-```
+```java
 class Animal {
     String name = "Peter";
 }
@@ -163,7 +163,7 @@ class Cat extends Animal {
 
 ## Example of Composition
 
-```
+```java
 public class Student {
 }
 public class NUS {
@@ -191,7 +191,7 @@ In summary, the main difference is methods of a Java interface are implicitly ab
 Java interface should be implemented using keyword “implements”; A Java abstract class should be extended using the keyword “extends”. An interface can extend another Java interface only, an abstract class can extend another Java class and implement multiple Java interfaces. A Java class can implement multiple interfaces but it can extend only one abstract class.
 
 Example of an Interface
-```
+```java
 interface Animal {
     public String animalSound();
     public void sleep();
@@ -203,30 +203,30 @@ interface Animal {
 
 # Generics & Collections 
 A generic type is a type with formal type parameters. e.g. 
-```
+```java
 interface Collection<E> {
     // ...
 }
 ```
 A parameterised type is an instantiation of a generic type with actual type arguments. e.g. 
-```
+```java
 Collection<String> coll = new LinkedList<String>();
 ```
 
 
 [Why do we need generics?](https://www.baeldung.com/java-generics) Take these lines of codes for example: 
-```   
+```java
 List list = new LinkedList();    
 list.add(new Integer(1)); 
 Integer i = list.iterator().next();
 ```
 The compiler will have an issue with the last line because it doesn't know what data type is returned. The compiler will require an explicit casting:
-```
+```java
 Integer i = (Integer) list.iterator().next();
 ```
 While the code above isn't wrong, the casting can be cumbersome because we already know that the data type in the list is an Integer. It would be a lot more efficient if programmers could express their intention of using specific types and the compiler can just handle checking the correctness of the type. This is where generics come into play. 
 We can change the first line in the code above by adding a `<>` containing the type:
-```
+```java
 List<Integer> list = new LinkedList<>();
 ```
 Put simply, generics force type safety in Java. Without generics, various bugs may only be revealed in runtime. With generics, the compiler highlights issues in compile time itself, making your code more robust and easier to debug and test. In summary, [generics add stability to your code by making more of your bugs detectable at compile time](https://howtodoinjava.com/java/generics/complete-java-generics-tutorial/). 
@@ -237,7 +237,7 @@ Put simply, generics force type safety in Java. Without generics, various bugs m
 ## What is it?
 
 For example: 
-```
+```java
 public class Entry<K, V> { 
     private K key;  
     private V value; 
@@ -249,11 +249,11 @@ public class Entry<K, V> {
 } 
 ```
 To invoke the general class, we can do this for example: 
-```
+```java
 Entry<Integer, String> myEntry = new Entry<Integer, String>(2, "two");
 ```
 When harnessing the power of Java generics, you let the compiler do the checking work for you. for example: 
-```
+```java
 List<String> names = new ArrayList<String>();
 names.add("Megan");
 names.add("Amy");
@@ -269,7 +269,7 @@ names.add(Boolean.FALSE); // compilation error!
 
 ## What is it?
 Generic methods are methods that can be called with arguments of different types. The compiler will ensure the correctness of whichever type is used. For example: 
-```
+```java
 public <T> List<T> fromArrayToList(T[] a) {   
     return Arrays.stream(a).collect(Collectors.toList());
 }
@@ -294,21 +294,21 @@ Another reason why arrays do not support generics is that arrays are _covariant_
 <summary>Wildcards</summary>
 In generic code, the question mark (?), called the wildcard, represented an unknown type. The wildcard can be used as the type of a parameter, field, or local variable and sometimes as a return type. Here are some examples: 
 
-```
+```java
 Collection<?> coll = new ArrayList<String>(); 
 List<? extends Number> list = new ArrayList<Long>(); 
 Pair<String,?> pair = new Pair<String,Integer>();
 ```
 
 Here are some invalid examples of the use of wildcard that will raise an error: 
-```
+```java
 List<? extends Number> list = new ArrayList<String>();  // String is not subclass of Number
 Comparator<? super String> comparator = new RuleBasedCollator(new Integer(10)); // Integer is not superclass of String
 ```
 
 ## Upper bounded wildcards 
 Type parameters can be bounded, meaning "restricted". We can restrict types that can be accepted by the method. For example, say you want to write a method that works on List<String>, List<Integer>, and List<double> you can achieve this by using an upper bounded wildcard e.g. you would specify `List<? extends Number>`. Here Integer, Double are subtypes of Number class. In layman’s terms, if you want the generic expression to accept all subclasses of a particular type, you will use upper bound wildcard using **'extends'** keyword. Example:
-```
+```java
 private Number sum(List<? extends Number> numbers){
       double s = 0.0;
       for (Number n : numbers)
@@ -319,7 +319,7 @@ private Number sum(List<? extends Number> numbers){
 
 ## Lower bounded wildcards
 Let's say there are three classes: `SuperClass`, `ChildClass` and `GrandChildClass`. GrandChildClass is subtype of ChildClass and SuperClass as well. So any generic list of SuperClasses and ChildClasses is capable of holding GrandChildClasses as well. We can use lower bound wildcard using **'super'** keyword. Example:
-```
+```java
 public static void addGrandChildren(List<? super GrandChildClass> grandChildren) {
     grandChildren.add(new GrandChildClass());
 }
@@ -332,7 +332,7 @@ public static void addGrandChildren(List<? super GrandChildClass> grandChildren)
 
 # Covariance and Contravariance
 Is a List < Cat > a List < Animal > ? The answer is no, and here's why:
-```
+```java
 List<Cat> cats = new List<Cat>();
 List<Animal> animals = cats;
 animals.add(new Dog());
@@ -341,7 +341,7 @@ Cat cat = cats.get(0); // Does not make sense
 It's important to note that generics are invariant. With generic types, Java has no way of knowing at runtime the type information of the type parameters, due to type erasure.
 
 To enforce covariance, we can make use of wildcards: 
-```
+```java
 List<?> covList = new ArrayList<Animal>();
 List<? extends Animal> covList = new ArrayList<Animal>(); // this means a List of objects that are instances of subclasses of Animal (e.g. Cat, Dog)
 List<? super Animal> covList = new ArrayList<Animal>(); // this means the list is typed to either the Animal class or a superclass of Animal 
