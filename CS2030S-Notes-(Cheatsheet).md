@@ -1,5 +1,5 @@
 # Introduction 
-Hello all! I was wildly confused about these topics when they were first introduced. Here are some resources that have helped me and I hope that they will be useful to you as well! This page comprises of topics covered up till recess week. 
+Hello everyone! I was wildly confused about these topics when they were first introduced. Here are some resources that have helped me and I hope that they will be useful to you as well! This page comprises of topics covered up till recess week. 
 
 ***
 
