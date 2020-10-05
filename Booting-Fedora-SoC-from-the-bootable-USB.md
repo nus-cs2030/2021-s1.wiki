@@ -26,6 +26,8 @@ Choose the USB stick to load Fedora SoC.
 
 Use the arrow keys to select "Start Fedora Soc".
 
+>NOTE: If you do not do anything for 10 seconds, it might automatically choose "Test this media & start Fedora Soc" for you. This will result in an error. If this happens, simply reboot your machine and boot from the USB stick again.
+
 ![start_fedora_soc](https://user-images.githubusercontent.com/65395269/94101330-30f78780-fe62-11ea-8e3a-bb7a92787cf0.png)
 
 And you've successfully booted into Fedora SoC!
@@ -70,6 +72,8 @@ Select the **right-most drive, not Fedora Media**.
 ### Booting Fedora SoC
 
 Use the arrow keys to select "Start Fedora Soc".
+
+>NOTE: If you do not do anything for 10 seconds, it might automatically choose "Test this media & start Fedora Soc" for you. This will result in an error. If this happens, simply reboot your machine and boot from the USB stick again.
 
 ![start_fedora_soc](https://user-images.githubusercontent.com/65395269/94101330-30f78780-fe62-11ea-8e3a-bb7a92787cf0.png)
 
