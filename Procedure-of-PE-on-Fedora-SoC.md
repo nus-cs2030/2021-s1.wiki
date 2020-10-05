@@ -63,6 +63,10 @@ Once connected, there will be an asterisk (*) beside NUSSTU-SoC to show that you
 If successful, you are now connected to internet and NUS SoC VPN! Press ESC twice to exit nmtui.
 
 ### Beginning the PE
+You will be asked if you would like to connect to the PE, enter `y` to connect, and `N` otherwise.
+
+![fedora_connect](https://user-images.githubusercontent.com/65395269/95043142-88bdaa80-070e-11eb-9987-50347e08e8c2.png)
+
 You will then be asked to enter your plab account and server `plabXXXX@peYYY`.
 
 Then, you will be asked to enter your plab password.
