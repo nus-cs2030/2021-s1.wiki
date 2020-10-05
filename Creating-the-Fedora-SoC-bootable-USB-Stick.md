@@ -95,6 +95,8 @@ Right-click the Fedora Media Writer application and click "Open".
 
 If you get an error saying "Fedora Media Writer can’t be opened because Apple cannot check it for malicious software.", just proceed to click "Open".
 
+>NOTE: If you double-click on Fedora Media Writer, the "Open" button will not appear.
+
 ### Selecting Options
 To select the Fedora-SoC ISO file you downloaded previously, click "Custom image".
 
