@@ -88,7 +88,9 @@ You will receive the message below when the upload is complete.
 
 ![fedora_upload](https://user-images.githubusercontent.com/65395269/94101266-21783e80-fe62-11ea-89f2-f785e56403e2.png)
 
-You can use `check-submission` to get a QR code for your submission.
+Type and enter `check-submission` to get a QR code for your submission.
+
+Take a picture of the QR code and keep it.
 
 Enter `exit` to exit the ssh. Then you may power off your machine.
 
