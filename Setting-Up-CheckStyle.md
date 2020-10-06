@@ -53,11 +53,11 @@ Place the alias at the bottom of your `.bashrc` file or wherever you prefer.
 1. Edit .bashrc file in vim
 vim ~/.bashrc
 
-**2a. To make checkstyle alias on all java files in the folder**
+2a. To make checkstyle alias on all java files in the folder
 Add alias to anywhere in the file and save it (w!)
 alias checkstyle="java -jar /[PATH_TO_FOLDER]/checkstyle-8.2-all.jar -c /[PATH_TO_FOLDER]/cs2030_checks.xml *.java"
 
-**ALTERNATIVE 2b. To make checkstyle alias on specific java file only**
+ALTERNATIVE 2b. To make checkstyle alias on specific java file only
 Add alias to anywhere in the file and save it (w!)
 alias checkstyle="java -jar /[PATH_TO_FOLDER]/checkstyle-8.2-all.jar -c /[PATH_TO_FOLDER]/cs2030_checks.xml"
 
@@ -73,11 +73,11 @@ Place the alias at the bottom of your `.bash_profile` file or wherever you prefe
 1. Edit .bash_profile file in vim
 vim ~/.bash_profile
 
-**2a. To make checkstyle alias on all java files in the folder**
+2a. To make checkstyle alias on all java files in the folder
 Add alias to anywhere in the file and save it (w!)
 alias checkstyle="java -jar [PATH_TO_FOLDER]/checkstyle-8.2-all.jar -c /[PATH_TO_FOLDER]/cs2030_checks.xml *.java"
 
-**ALTERNATIVE 2b. To make checkstyle alias on specific java file only**
+ALTERNATIVE 2b. To make checkstyle alias on specific java file only
 Add alias to anywhere in the file and save it (w!)
 alias checkstyle="java -jar [PATH_TO_FOLDER]/checkstyle-8.2-all.jar -c /[PATH_TO_FOLDER]/cs2030_checks.xml"
 
