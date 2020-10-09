@@ -4,6 +4,7 @@ Download only the latest ISO (at the top).
 
 ## Version - 0898861
 
+Changelog:
 - Included `help-pe` command
 - Included experimental `see-javadocs` command to see javadocs in firefox
 - Bugfixes with pe sync and core code.
