@@ -1,8 +1,17 @@
 # Download links for Fedora-SoC
 
+Download only the latest ISO (at the top).
+
+## Version - 0898861
+
+- Included `help-pe` command
+- Included experimental `see-javadocs` command to see javadocs in firefox
+- Bugfixes with pe sync and core code.
+
+Links:
+* [Windows Machines](https://drive.google.com/file/d/1gqC_Lei3oiCn-9PvT9CKZ_r1RnIUCI2Z/view?usp=sharing)
+* [Mac Machines (Coming soon)]()
+
 ## Version - 8909d65
 
-Initial Release
-
-* [Windows](https://drive.google.com/file/d/1PfvGvbBfyBir1NSYzpB1Wc-8QXPmCBpR/view?usp=sharing)
-* Mac version will be uploaded on Friday, 9 Oct
+- Initial Release
