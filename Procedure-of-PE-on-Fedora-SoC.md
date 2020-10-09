@@ -77,6 +77,12 @@ Then, you will be asked to enter your plab password.
 
 > DISCLAIMER: Your screen will be recorded during the PE for invigilation purposes.
 
+Upon successful login, you will see this screen and the PE will have started.
+
+![fedora_pe_start](https://user-images.githubusercontent.com/65395269/94101260-1fae7b00-fe62-11ea-935c-b67c9aa959af.png)
+
+You can view these commands by entering `start-pe`.
+
 ### Ending the PE
 When you are done with the PE, enter `end-pe` to stop the PE.
 
