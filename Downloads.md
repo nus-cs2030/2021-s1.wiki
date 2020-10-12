@@ -2,9 +2,11 @@
 
 Download only the latest ISO (at the top).
 
-> Note for Macs -- Known problems below
+> Note for Macs -- Known problems below, these problems are normal, report the problems using the survey listed below.
 > 1. Wifi Problems -- Use a usbc to ethernet/Wifi 
 > 1. Display TTY problems, some lines are not displayed -- use the command `clear`
+
+Fill in this survey after the first successful boot into Fedora-SoC: [Fedora-SoC Survey](https://forms.gle/xXRbJQQwsjbz5Dxz6)
 
 ## Version - 6e74d1e
 
