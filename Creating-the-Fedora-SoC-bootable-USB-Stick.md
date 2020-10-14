@@ -24,13 +24,9 @@ Refer to the following sections below based on your operating system.
 ## Windows
 Refer to the following steps to create a Fedora-SoC USB stick from Windows 7 or later.
 
-### Installing Rufus
-The first step is to install Rufus, which is "... _a utility that helps to format and create bootable USB flash drives, such as USB keys/pendrives, memory sticks, etc_." (source: the [Rufus official website](https://rufus.ie/) )
+### Using Rufus
+Open the rufus-3.11p.exe file. (that was included in the .zip file you downloaded)
 
-Head over to the [Rufus official website](https://rufus.ie/), and scroll down to the Downloads section. Download the latest version of the Rufus executable.
-
-Run Rufus.
-### Device Selection
 Insert your USB stick into your machine.
 
 Within Rufus, select your USB stick under the "Devices" selection menu. **Ensure that you have selected the right device**.
@@ -83,11 +79,7 @@ Refer to the following steps to create a Fedora-SoC USB stick from MacOS.
 ### Installing Fedora Media Writer
 Fedora Media Writer is "..._an easy way to make bootable USB media to install Fedora_" (source: [Fedora official documentation](https://docs.fedoraproject.org/en-US/fedora/rawhide/install-guide/install/Preparing_for_Installation/))
 
-Head over to the [Fedora official download page](https://getfedora.org/en/workstation/download/) and download Fedora Media Writer for MacOS.
-
-![fmw_download](https://user-images.githubusercontent.com/65395269/94101271-22a96b80-fe62-11ea-9dc7-efffe9e0c227.png)
-
-Open the .dmg file and copy the Fedora Media Writer file into your applications folder.
+Open the FedoraMediaWriter-osx-latest.dmg file (that was included in the .zip file you downloaded) and copy the Fedora Media Writer file into your applications folder.
 
 ![fmw_application](https://user-images.githubusercontent.com/65395269/94101270-2210d500-fe62-11ea-9bf9-b3ffa325531e.png)
 
