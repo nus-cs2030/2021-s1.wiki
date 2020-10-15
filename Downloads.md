@@ -8,15 +8,20 @@ Download only the latest ISO (at the top).
 
 Fill in this survey after the first successful boot into Fedora-SoC (also for mac problems): [Fedora-SoC Survey](https://forms.gle/xXRbJQQwsjbz5Dxz6)
 
+## Version - 8fe7705
+
+Changelog:
+- Added Broadcom drivers (fixed for some Windows and Mac laptop's wifi problems)
+
+Links:
+* [Windows Machines](https://drive.google.com/file/d/1PZA16mz37LDV5hQ2Cbw28d3Dp3OIt747/view?usp=sharing)
+* [Mac Machines](https://drive.google.com/file/d/132c7ugKU7JhhX0n9i9LARu93jL9XjfCx/view?usp=sharing)
+
 ## Version - 6e74d1e
 
 Changelog:
 - Included `see-javadocs` with full-screen browser
 - Implemented Alt+a to switch between javadocs and terminal
-
-Links:
-* [Windows Machines](https://drive.google.com/file/d/1v_Ivp4klfr6kfzH3xOW72HbvhT8RIBU6/view?usp=sharing)
-* [Mac Machines](https://drive.google.com/file/d/18fM6Xb8SW3Tr5XDrIyvilcyEGBgqj5Sb/view?usp=sharing)
 
 ## Version - 0898861
 
