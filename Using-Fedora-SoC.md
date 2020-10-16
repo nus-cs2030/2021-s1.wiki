@@ -5,7 +5,8 @@ This page will explain how to start up the PE on Fedora SoC.
 2. [Connecting to the Internet and VPN](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#connecting-to-the-internet-and-vpn)
 3. [Beginning the PE](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#beginning-the-pe)
 4. [Viewing Java Docs](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#viewing-java-docs)
-5. [Ending the PE](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#ending-the-pe)
+5. [Splitting screen](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#)
+6. [Ending the PE](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#ending-the-pe)
 
 ### Logging in
 
@@ -93,9 +94,42 @@ You can view these commands by entering `start-pe`.
 ### Viewing Java Docs
 To open Java Docs for the first time, use `see-javadocs`.
 
+You will be asked if you want to continue to Javadocs. Enter `y` to continue, or `N` if you change your mind.
+
+![fedora_see_javadocs](https://user-images.githubusercontent.com/65395269/96212834-39973580-0faa-11eb-8e25-f5bde1108e29.png)
+
 To go back to the command line interface, press Alt + A (PC) or Option + A (Mac).
 
 To return to the Java Docs, press Alt + A (PC) or Option + A (Mac).
+
+### Splitting screens
+If you want to split your screen (e.g. to use elinks on one side and vim on the other), first enter `screen`.
+
+You should now see this on your screen.
+
+![screen_initial](https://user-images.githubusercontent.com/65395269/96212825-3734db80-0faa-11eb-9235-7ccb831df437.png)
+
+Press Ctrl + A (Control + A on Mac). Then press the '|' key (Shift + \). Your screen should now be split into 2.
+
+![screen_split](https://user-images.githubusercontent.com/65395269/96212812-32702780-0faa-11eb-9c44-2ba40f1e3262.png)
+
+Press Ctrl + A (Control + A on Mac). Then press the 'Tab' key to switch to the other screen.
+
+You should see the cursor move over.
+
+![screen_switch](https://user-images.githubusercontent.com/65395269/96213531-ce4e6300-0fab-11eb-846b-a3c01336995b.png)
+
+Press Ctrl + A (Control + A on Mac). Then press the 'c' key to create a new window.
+
+![screen_create](https://user-images.githubusercontent.com/65395269/96212823-369c4500-0faa-11eb-8084-1466a193704e.png)
+
+Now you can press Ctrl + A (Control + A on Mac) then press the 'Tab' key to switch between the screens and use terminal commands on both.
+
+To close a window, go to the window then press Ctrl + D (Control + D on Mac)
+
+When you close all windows, you will be exited from Screen.
+
+![screen_close](https://user-images.githubusercontent.com/65395269/96212818-356b1800-0faa-11eb-8b38-8c868082175f.png)
 
 ### Ending the PE
 When you are done with the PE, enter `end-pe` to stop the PE.
