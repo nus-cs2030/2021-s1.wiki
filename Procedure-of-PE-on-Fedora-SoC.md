@@ -1,5 +1,12 @@
 This page will explain how to start up the PE on Fedora SoC.
 
+## Contents:
+1. [Logging in](https://github.com/nus-cs2030/2021-s1/wiki/Procedure-of-PE-on-Fedora-SoC#logging-in)
+2. [Connecting to the Internet and VPN](https://github.com/nus-cs2030/2021-s1/wiki/Procedure-of-PE-on-Fedora-SoC#connecting-to-the-internet-and-vpn)
+3. [Beginning the PE](https://github.com/nus-cs2030/2021-s1/wiki/Procedure-of-PE-on-Fedora-SoC#beginning-the-pe)
+4. [Viewing Java Docs](https://github.com/nus-cs2030/2021-s1/wiki/Procedure-of-PE-on-Fedora-SoC#viewing-java-docs)
+5. [Ending the PE](https://github.com/nus-cs2030/2021-s1/wiki/Procedure-of-PE-on-Fedora-SoC#ending-the-pe)
+
 ### Logging in
 
 First, you will be prompted to log in. Log in with `CS2030`.
@@ -82,6 +89,13 @@ Upon successful login, you will see this screen and the PE will have started.
 ![fedora_pe_start](https://user-images.githubusercontent.com/65395269/94101260-1fae7b00-fe62-11ea-935c-b67c9aa959af.png)
 
 You can view these commands by entering `start-pe`.
+
+### Viewing Java Docs
+To open Java Docs for the first time, use `see-javadocs`.
+
+To go back to the command line interface, press Ctrl + A (PC) or Option + A (Mac).
+
+To return to the Java Docs, press Ctrl + A (PC) or Option + A (Mac).
 
 ### Ending the PE
 When you are done with the PE, enter `end-pe` to stop the PE.
