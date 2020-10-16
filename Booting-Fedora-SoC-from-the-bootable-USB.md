@@ -1,8 +1,8 @@
 This page will explain how you can boot Fedora-SoC from the bootable USB Stick you have created.
 
 Refer to the following sections below based on your operating system.
-* [PC](https://github.com/eric-vader/Fedora-SoC/wiki/Booting-Fedora-SoC-from-the-bootable-USB#pc)
-* [Mac](https://github.com/eric-vader/Fedora-SoC/wiki/Booting-Fedora-SoC-from-the-bootable-USB#mac)
+* [PC](https://github.com/nus-cs2030/2021-s1/wiki/Booting-Fedora-SoC-from-the-bootable-USB#pc)
+* [Mac](https://github.com/nus-cs2030/2021-s1/wiki/Booting-Fedora-SoC-from-the-bootable-USB#mac)
 
 ## PC
 Refer to the following steps to boot Fedora SoC from the bootable USB stick on Windows 7 or later.
