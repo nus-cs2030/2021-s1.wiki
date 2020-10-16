@@ -14,7 +14,7 @@ Changelog:
 - Added Broadcom drivers (fixed for some Windows and Mac laptop's wifi problems)
 
 Links:
-* [Windows Machines](https://drive.google.com/file/d/1PZA16mz37LDV5hQ2Cbw28d3Dp3OIt747/view?usp=sharing)
+* [Windows Machines](https://drive.google.com/file/d/1QxhsdT51rC32guOXsIWp4lifo61VDK_b/view?usp=sharing)
 * [Mac Machines](https://drive.google.com/file/d/132c7ugKU7JhhX0n9i9LARu93jL9XjfCx/view?usp=sharing)
 
 ## Version - 6e74d1e
