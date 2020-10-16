@@ -77,6 +77,10 @@ Use the arrow keys to select "Start Fedora Soc".
 
 ![start_fedora_soc](https://user-images.githubusercontent.com/65395269/94101330-30f78780-fe62-11ea-8e3a-bb7a92787cf0.png)
 
+Your machine will start booting into Fedora SoC.
+
+>If you see a light grey screen after booting, simply press any alphabet key.
+
 And you've successfully booted into Fedora SoC!
 
 Now, follow [this guide](https://github.com/nus-cs2030/2021-s1/wiki/Procedure-of-PE-on-Fedora-SoC) to start up the PE on Fedora SoC.
