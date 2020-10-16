@@ -93,9 +93,9 @@ You can view these commands by entering `start-pe`.
 ### Viewing Java Docs
 To open Java Docs for the first time, use `see-javadocs`.
 
-To go back to the command line interface, press Ctrl + A (PC) or Option + A (Mac).
+To go back to the command line interface, press Alt + A (PC) or Option + A (Mac).
 
-To return to the Java Docs, press Ctrl + A (PC) or Option + A (Mac).
+To return to the Java Docs, press Alt + A (PC) or Option + A (Mac).
 
 ### Ending the PE
 When you are done with the PE, enter `end-pe` to stop the PE.
