@@ -371,6 +371,23 @@ While reflection allows extensibility of features, it may cause an exposure to i
 ***
 
 # [Lambda Expressions](https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html)
+Lambda expressions allow for methods in functional interfaces to be defined directly as such:
+`(x,y) -> x + y` instead of:
+
+```
+new BiFunction<Integer, Integer, Integer>() {
+    Integer apply (Integer x, Integer y) {
+        return x + y;
+    }
+}
+```
+
+For the following functional interfaces, lambda expressions tend to be of the following forms:
+* `Function`: `x -> do something on x to give back something` (Becomes Function apply method, commonly used for map)
+* `Predicate`: `x -> test for x to give back boolean` (Becomes Predicate test method, commonly used for filter)
+* `BiFunction`: `(x,y) -> do something on x and y to give back something` (Note the brackets required for inputs)
+* `Supplier`: `() -> give back something` (Nullary lambda that takes no arguments, note the brackets. Any input is from side-effect)
+* `Consumer`: `x -> do something on x but get back nothing` (For no return values)
 
 ***
 
