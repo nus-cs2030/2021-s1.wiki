@@ -24,52 +24,40 @@ Refer to the following sections below based on your operating system.
 ## Windows
 Refer to the following steps to create a Fedora-SoC USB stick from Windows 7 or later.
 
-### Using Rufus
-Open the rufus-3.11p.exe file. (that was included in the .zip file you downloaded)
+### Installing Fedora Media Writer
+Fedora Media Writer is "..._an easy way to make bootable USB media to install Fedora_" (source: [Fedora official documentation](https://docs.fedoraproject.org/en-US/fedora/rawhide/install-guide/install/Preparing_for_Installation/))
 
-Insert your USB stick into your machine.
+Open the setup file (that was included in the .zip file you downloaded) and install Fedora Media Writer.
 
-Within Rufus, select your USB stick under the "Devices" selection menu. **Ensure that you have selected the right device**.
-
-![rufus_select_device](https://user-images.githubusercontent.com/65395269/94101321-2dfc9700-fe62-11ea-8366-3a25cbfc9b3b.png)
+Open Fedora Media Writer.
 
 ### Selecting Options
-To select the Fedora-SoC ISO file you downloaded previously, click the SELECT to the right of “Boot selection”.
+To select the Fedora-SoC ISO file you downloaded previously, click "Custom image".
 
-![rufus_boot_select](https://user-images.githubusercontent.com/65395269/94101315-2ccb6a00-fe62-11ea-9239-5052743c5dd6.png)
+> Make sure you download the PC version of the ISO
 
-Locate and select the appropriate ISO file and click on Open.
+![fmw_win_custom](https://user-images.githubusercontent.com/65395269/96571172-d258e880-12fd-11eb-8770-d0e0ab75e553.png)
 
-![rufus_select_iso](https://user-images.githubusercontent.com/65395269/94101323-2e952d80-fe62-11ea-8e18-576b0fadfa59.png)
+Locate and select the appropriate ISO file and click "Open" in the bottom right corner of the window.
 
-The Volume label will be updated to reflect the ISO selected.
-
-![rufus_final](https://user-images.githubusercontent.com/65395269/94101316-2ccb6a00-fe62-11ea-8deb-55b504d1ef92.png)
-
-The default selections for Partition scheme (MBR) and Target system (BIOS (or UEFI-CSM)) are appropriate. Likewise, the defaults for File system (FAT32) and Cluster size (4096MB) is just fine too. Leave them as-is.
+![fmw_win_select](https://user-images.githubusercontent.com/65395269/96571185-d38a1580-12fd-11eb-9bf6-58b1a1b20f0b.png)
 
 ### Initiating the Write Process
-Click START to initiate the write process.
+Insert your USB stick into your machine and select that USB stick in the dropdown menu.
 
-You may be alerted that Rufus requires additional files to complete writing the ISO. If this dialog box appears, select Yes to continue.
+All data on your selected USB stick is about to be destroyed. This is a good moment to double check you’ve selected the correct device.
 
-![rufus_additional](https://user-images.githubusercontent.com/65395269/94101311-2c32d380-fe62-11ea-9005-64e59146fc14.png)
+When you’re confident you have selected to correct device, click on the red "Write to Disk" button.
 
-You will then be alerted that Rufus has detected that the Fedora-SoC ISO is an ISOHybrid image. This means the same image file can be used as the source for both a DVD and a USB stick without requiring conversion.
+![fmw_win_ready](https://user-images.githubusercontent.com/65395269/96571182-d2f17f00-12fd-11eb-85fe-5f8139519df9.png)
 
-Select Write in DD Image mode and click OK to continue.
+The ISO will now be written to your USB stick, and the progress bar in Fedora Media Writer will give you some indication of where you are in the process.
 
-![rufus_iso_image](https://user-images.githubusercontent.com/65395269/94101318-2d640080-fe62-11ea-8532-7d87396af439.png)
+![fmw_win_writing](https://user-images.githubusercontent.com/65395269/96571163-d127bb80-12fd-11eb-8fcf-c7631c240d4e.png)
 
-Rufus will also warn you that all data on your selected USB stick is about to be destroyed. This is a good moment to double check you’ve selected the correct device before clicking OK when you’re confident you have.
+When Fedora Media Writer has finished writing the USB stick, the Status bar will be red filled and the word "Finished!" will appear in the center. Select CLOSE to complete the write process. Your USB stick is ready.
 
-![rufus_warning](https://user-images.githubusercontent.com/65395269/94101324-2f2dc400-fe62-11ea-9992-866d8ec9cfcd.png)
-
-The ISO will now be written to your USB stick, and the progress bar in Rufus will give you some indication of where you are in the process. With a reasonably modern machine, this should take around 10 minutes. Total elapsed time is shown in the lower right corner of the Rufus window.
-
-![rufus_progress](https://user-images.githubusercontent.com/65395269/94101319-2dfc9700-fe62-11ea-8fa3-33ab1390614e.png)
-
-When Rufus has finished writing the USB stick, the Status bar will be green filled and the word READY will appear in the center. Select CLOSE to complete the write process. Your USB stick is ready.
+![fmw_win_finished](https://user-images.githubusercontent.com/65395269/96571179-d2f17f00-12fd-11eb-841b-f5d40a292fbb.png)
 
 Now, you will need to [boot into the Fedora-SoC ISO using the bootable USB stick you just created.](https://github.com/nus-cs2030/2021-s1/wiki/Booting-Fedora-SoC-from-the-bootable-USB)
 
