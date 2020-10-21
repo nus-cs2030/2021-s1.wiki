@@ -5,6 +5,7 @@ This page will explain how to start up the PE on Fedora SoC.
 2. [Connecting to the Internet and VPN](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#connecting-to-the-internet-and-vpn)
 3. [Beginning the PE](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#beginning-the-pe)
 4. [Viewing Java Docs](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#viewing-java-docs)
+5. [Changing Keyboard Layout](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#changing-keyboard-layout)
 5. [Splitting screens](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#splitting-screens)
 6. [Ending the PE](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#ending-the-pe)
 
