@@ -102,6 +102,17 @@ To go back to the command line interface, press Alt + A (PC) or Option + A (Mac)
 
 To return to the Java Docs, press Alt + A (PC) or Option + A (Mac).
 
+### Changing Keyboard Layout
+
+The default keyboard layout may not be correct for your machine. View all available keyboard layouts using the command `localectl list-keymaps | less`
+
+Set your desired keyboard layout using `loadkeys`, referencing the layout from the previous command. 
+For example, to set the US keyboard:
+```
+loadkeys us
+```
+
+
 ### Splitting screens
 If you want to split your screen (e.g. to use elinks on one side and vim on the other), first enter `screen`.
 
