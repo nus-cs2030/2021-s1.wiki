@@ -16,10 +16,11 @@ Changelog:
 - Fixed browser problems
 - Removed `screen` command, use `tmux` instead. `screen` will be removed
 - Fixed issue with `switch-to-javadocs` where it cannot be executed in a `tmux` terminal
+- Use Fedora Media Writer for Windows instead of rufus
 
 Links:
-* [Windows Machines]()
-* [Mac Machines]()
+* [Windows Machines](https://drive.google.com/file/d/15kqWV6SXE_jiaTMlKHByRCGxBGG9NxYV/view?usp=sharing)
+* [Mac Machines](https://drive.google.com/file/d/1LlN67T61VvLpLPyRSuT7zqW9iQa5WS6d/view?usp=sharing)
 
 ## Version - 8fe7705
 
