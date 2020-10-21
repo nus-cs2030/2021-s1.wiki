@@ -24,15 +24,15 @@ Choose the USB stick to load Fedora SoC.
 
 ### Booting Fedora SoC
 
-Use the arrow keys to select "Test this media & start Fedora Soc".
+If you are booting into this ISO for the first time, use the arrow keys to select "Test this media & start Fedora Soc". If not select "Start Fedora Soc".
 
 >If you do not see "Test this media & start Fedora Soc", select "Troubleshooting" then select "Test this media & start Fedora Soc".
 
 ![start_fedora_soc](https://user-images.githubusercontent.com/65395269/96212846-41ef7080-0faa-11eb-80fa-2063f4698739.png)
 
-Your machine will run a test to ensure that the ISO is correct.
+If you selected "Test this media & start Fedora Soc", your machine will run a test to ensure that the ISO is correct. Once it passes the test, your machine will start booting into Fedora SoC.
 
-Once it passes the test, your machine will start booting into Fedora SoC.
+If you selected "Start Fedora Soc", your machine will start booting into Fedora SoC.
 
 >If you see a light grey screen after booting, simply press any alphabet key.
 
@@ -77,11 +77,15 @@ Select the **right-most drive, not Fedora Media**.
 
 ### Booting Fedora SoC
 
-Use the arrow keys to select "Test this media & start Fedora Soc".
+If you are booting into this ISO for the first time, use the arrow keys to select "Test this media & start Fedora Soc". If not select "Start Fedora Soc".
+
+>If you do not see "Test this media & start Fedora Soc", select "Troubleshooting" then select "Test this media & start Fedora Soc".
 
 ![start_fedora_soc](https://user-images.githubusercontent.com/65395269/96212846-41ef7080-0faa-11eb-80fa-2063f4698739.png)
 
-Your machine will start booting into Fedora SoC.
+If you selected "Test this media & start Fedora Soc", your machine will run a test to ensure that the ISO is correct. Once it passes the test, your machine will start booting into Fedora SoC.
+
+If you selected "Start Fedora Soc", your machine will start booting into Fedora SoC.
 
 >If you see a light grey screen after booting, simply press any alphabet key.
 
