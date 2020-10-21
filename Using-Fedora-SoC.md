@@ -17,13 +17,14 @@ First, you will be prompted to log in. Log in with `CS2030`.
 
 ![fedora_login](https://user-images.githubusercontent.com/65395269/94101256-1e7d4e00-fe62-11ea-8948-7ebdfd929762.png)
 
+Your Fedora SoC version will be shown. Ensure that the version you are using is the latest one found in the [Downloads page](https://github.com/nus-cs2030/2021-s1/wiki/Downloads) before proceeding to the next step. **Problems with previous versions will not be entertained.**
+
+![fedora_version](https://user-images.githubusercontent.com/65395269/96693474-de09e500-13b9-11eb-9bc5-63986c935b05.png)
+
+
 Next, you need to choose a font size. Test out any integer from 0 - 8 and enter `q` when you are done.
 
 ![fedora_font_size](https://user-images.githubusercontent.com/65395269/94101255-1d4c2100-fe62-11ea-8850-df55bc83371c.png)
-
-Your Fedora SoC version will be shown. Ensure that the version you are using is the latest one found in the [Downloads page](https://github.com/nus-cs2030/2021-s1/wiki/Downloads). **Problems with previous versions will not be entertained.**
-
-![fedora_version](https://user-images.githubusercontent.com/65395269/96692926-38567600-13b9-11eb-99e0-92dc447b46af.png)
 
 Then, you will be asked to enter your NUSNET id `E0XXXXXX` (the 'E' has to be in uppercase).
 
