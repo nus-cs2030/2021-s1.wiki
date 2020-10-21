@@ -1,13 +1,15 @@
 This page will explain how to start up the PE on Fedora SoC.
 
-## Contents:
+## Important PE Instructions:
 1. [Logging in](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#logging-in)
 2. [Connecting to the Internet and VPN](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#connecting-to-the-internet-and-vpn)
 3. [Beginning the PE](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#beginning-the-pe)
 4. [Viewing Java Docs](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#viewing-java-docs)
+6. [Ending the PE](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#ending-the-pe)
+
+## Miscellaneous Instructions:
 5. [Changing Keyboard Layout](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#changing-keyboard-layout)
 5. [Splitting screens](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#splitting-screens)
-6. [Ending the PE](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#ending-the-pe)
 
 ### Logging in
 
@@ -103,6 +105,25 @@ To go back to the command line interface, press Alt + A (PC) or Option + A (Mac)
 
 To return to the Java Docs, press Alt + A (PC) or Option + A (Mac).
 
+### Ending the PE
+When you are done with the PE, enter `end-pe` to stop the PE.
+
+You will be asked to confirm if you want to exit. Enter `y` to confirm, enter `N` if you don't want to end yet.
+
+Your files will then be automatically uploaded for you.
+
+You will receive the message below when the upload is complete.
+
+![fedora_upload](https://user-images.githubusercontent.com/65395269/94101266-21783e80-fe62-11ea-89f2-f785e56403e2.png)
+
+Type and enter `check-submission` to get a QR code for your submission.
+
+Take a picture of the QR code and keep it.
+
+Enter `exit` to exit the ssh. Then you may power off your machine.
+
+Congratulations! You have completed the PE.
+
 ### Changing Keyboard Layout
 
 The default keyboard layout may not be correct for your machine. View all available keyboard layouts using the command `localectl list-keymaps | less`
@@ -142,22 +163,3 @@ To close a window, go to the window then press Ctrl + D (Control + D on Mac)
 When you close all windows, you will be exited from Screen.
 
 ![screen_close](https://user-images.githubusercontent.com/65395269/96212818-356b1800-0faa-11eb-8b38-8c868082175f.png)
-
-### Ending the PE
-When you are done with the PE, enter `end-pe` to stop the PE.
-
-You will be asked to confirm if you want to exit. Enter `y` to confirm, enter `N` if you don't want to end yet.
-
-Your files will then be automatically uploaded for you.
-
-You will receive the message below when the upload is complete.
-
-![fedora_upload](https://user-images.githubusercontent.com/65395269/94101266-21783e80-fe62-11ea-89f2-f785e56403e2.png)
-
-Type and enter `check-submission` to get a QR code for your submission.
-
-Take a picture of the QR code and keep it.
-
-Enter `exit` to exit the ssh. Then you may power off your machine.
-
-Congratulations! You have completed the PE.
