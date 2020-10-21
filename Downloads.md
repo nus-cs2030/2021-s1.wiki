@@ -8,14 +8,23 @@ Download only the latest ISO (at the top).
 
 Fill in this survey after the first successful boot into Fedora-SoC (also for mac problems): [Fedora-SoC Survey](https://forms.gle/xXRbJQQwsjbz5Dxz6)
 
+## Version - d3ed0f7
+
+Changelog:
+- Patched mac problems with Broadcom Wifi
+- Updated Switching to Javadocs mechanism - changed key bindings
+- Fixed browser problems
+- Removed `screen` command, use `tmux` instead. `screen` will be removed
+- Fixed issue with `switch-to-javadocs` where it cannot be executed in a `tmux` terminal
+
+Links:
+* [Windows Machines]()
+* [Mac Machines]()
+
 ## Version - 8fe7705
 
 Changelog:
 - Added Broadcom drivers (fixed for some Windows and Mac laptop's wifi problems)
-
-Links:
-* [Windows Machines](https://drive.google.com/file/d/1QxhsdT51rC32guOXsIWp4lifo61VDK_b/view?usp=sharing)
-* [Mac Machines](https://drive.google.com/file/d/132c7ugKU7JhhX0n9i9LARu93jL9XjfCx/view?usp=sharing)
 
 ## Version - 6e74d1e
 
