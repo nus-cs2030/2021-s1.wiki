@@ -21,6 +21,10 @@ Next, you need to choose a font size. Test out any integer from 0 - 8 and enter 
 
 ![fedora_font_size](https://user-images.githubusercontent.com/65395269/94101255-1d4c2100-fe62-11ea-8850-df55bc83371c.png)
 
+Your Fedora SoC version will be shown. Ensure that the version you are using is the latest one found in the [Downloads page](https://github.com/nus-cs2030/2021-s1/wiki/Downloads). **Problems with previous versions will not be entertained.**
+
+![fedora_version](https://user-images.githubusercontent.com/65395269/96692926-38567600-13b9-11eb-99e0-92dc447b46af.png)
+
 Then, you will be asked to enter your NUSNET id `E0XXXXXX` (the 'E' has to be in uppercase).
 
 After entering, you will be asked to double check your NUSNET id, enter `y` if it is correct, and `N` if it is wrong.
