@@ -9,7 +9,6 @@ This page will explain how to start up the PE on Fedora SoC.
 
 ## Miscellaneous Instructions:
 5. [Changing Keyboard Layout](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#changing-keyboard-layout)
-5. [Splitting screens](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#splitting-screens)
 
 ### Logging in
 
@@ -138,33 +137,3 @@ For example, to set the US keyboard:
 ```
 loadkeys us
 ```
-
-
-### Splitting screens
-If you want to split your screen (e.g. to use elinks on one side and vim on the other), first enter `screen`.
-
-You should now see this on your screen.
-
-![screen_initial](https://user-images.githubusercontent.com/65395269/96212825-3734db80-0faa-11eb-9235-7ccb831df437.png)
-
-Press Ctrl + A (Control + A on Mac). Then press the '|' key (Shift + \). Your screen should now be split into 2.
-
-![screen_split](https://user-images.githubusercontent.com/65395269/96212812-32702780-0faa-11eb-9c44-2ba40f1e3262.png)
-
-Press Ctrl + A (Control + A on Mac). Then press the 'Tab' key to switch to the other screen.
-
-You should see the cursor move over.
-
-![screen_switch](https://user-images.githubusercontent.com/65395269/96213531-ce4e6300-0fab-11eb-846b-a3c01336995b.png)
-
-Press Ctrl + A (Control + A on Mac). Then press the 'c' key to create a new window.
-
-![screen_create](https://user-images.githubusercontent.com/65395269/96212823-369c4500-0faa-11eb-8084-1466a193704e.png)
-
-Now you can press Ctrl + A (Control + A on Mac) then press the 'Tab' key to switch between the screens and use terminal commands on both.
-
-To close a window, go to the window then press Ctrl + D (Control + D on Mac)
-
-When you close all windows, you will be exited from Screen.
-
-![screen_close](https://user-images.githubusercontent.com/65395269/96212818-356b1800-0faa-11eb-8b38-8c868082175f.png)
