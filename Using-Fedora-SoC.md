@@ -145,7 +145,7 @@ You should now see this on your screen.
 
 To split your screen vertically, press Ctrl + B (Control + B on Mac). Then press the press the `%` key.
 
-To split your screen horizontally, press Ctrl + B (Control + B on Mac). Then press the press the `"` key twice.
+To split your screen horizontally, press Ctrl + B (Control + B on Mac). Then press the press the `"` key.
 
 To move between screens, press Ctrl + B (Control + B on Mac), then press the Up, Down, Left or Right key to navigate.
 
