@@ -5,10 +5,11 @@ This page will explain how to start up the PE on Fedora SoC.
 2. [Connecting to the Internet and VPN](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#connecting-to-the-internet-and-vpn)
 3. [Beginning the PE](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#beginning-the-pe)
 4. [Viewing Java Docs](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#viewing-java-docs)
-6. [Ending the PE](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#ending-the-pe)
+5. [Ending the PE](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#ending-the-pe)
 
 ## Miscellaneous Instructions:
-5. [Changing Keyboard Layout](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#changing-keyboard-layout)
+6. [Changing Keyboard Layout](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#changing-keyboard-layout)
+7. [Splitting screens](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#splitting-screens)
 
 ### Logging in
 
@@ -137,3 +138,15 @@ For example, to set the US keyboard:
 ```
 loadkeys us
 ```
+### Splitting screens
+If you want to split your screen (e.g. to use elinks on one side and vim on the other), first enter `tmux`.
+
+You should now see this on your screen.
+
+To split your screen vertically, press Ctrl + B (Control + B on Mac). Then press the press the `%` key.
+
+To split your screen horizontally, press Ctrl + B (Control + B on Mac). Then press the press the `"` key twice.
+
+To move between screens, press Ctrl + B (Control + B on Mac), then press the Up, Down, Left or Right key to navigate.
+
+To close a screen, press Ctrl + B (Control + B on Mac), then press the 'X' key. Then enter `y` to close or `n` if you change your mind.
