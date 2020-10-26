@@ -517,9 +517,11 @@ applyList(list, x -> x * x);
 
 <details>
 <summary>BiFunction</summary>
+A function that accepts two arguments and produces a result.
 
 ```java
-
+// takes two Integers and return an Integer
+BiFunction<Integer, Integer, Integer> func = (x1, x2) -> x1 + x2;
 ```
 
 </details> 
@@ -527,22 +529,41 @@ applyList(list, x -> x * x);
 
 <details>
 <summary>Predicate</summary>
+A function that returns true or false. 
 
 ```java
-Predicate<Integer> isEven = x -> (x % 2) == 0;
+Predicate<Integer> isEven = x -> (x % 2) == 0; 
 ```
 
 </details> 
 
 
 <details>
-<summary>Supplier & Consumer</summary>
+<summary>Supplier</summary>
+Supplier is a function that does not take in any argument but produces a value of the type that is specified.
 
 ```java
 Random rng = new Random(1);
 Supplier<Integer> randomInteger = () -> rng.nextInt();
+```
 
+</details>
+
+
+<details>
+<summary>Consumer</summary>
+Consumer is a function that accepts a single input argument and returns no result.
+
+```java
 Consumer<Boolean> printer = System.out::println;
+
+// another Consumer example
+Consumer<List<Integer>> dispList = list -> list
+    .stream()
+    .forEach(a -> System.out.print(a + " "));
+
+// Implement dispList using accept() 
+dispList.accept(list); 
 ```
 
 </details> 
@@ -638,13 +659,23 @@ Functor<T> is always an immutable container, thus map never mutates the original
 <summary>Monad</summary>
 
 ## What is it?
-(to be updated)
+"Imagine a monad as a container that wraps a value and provides us with a set of transformations over this value and the ability to get this value back with all the transformations applied." - Matt Fowler 
+
+Monads are an abstraction that allows you to build chains of sequential operations. 
 
 ## How it works 
-(to be updated)
+Example of monad:
+
+```java
+List<String> sortedOrderList = Arrays
+    .asList(“1”, “5”, “hello”, “23”)
+    .stream()
+    .map(String::toUpperCase)
+    .sorted()
+    .collect(Collectors.toList());
+```
 
 </details>
-
 
 
 ***
@@ -797,29 +828,12 @@ Here are some helpful links regarding Optional:
 
 <details>
 <summary>LazyList</summary>
-(to be updated)
-
-```java
-UnaryOperator<Integer> op = x -> {
-    System.out.println("op called");
-    return x + 1;
-}
-
-Supplier<Integer> s = () -> {
-    System.out.println(420);
-    return 1;
-}
-
-Lazy<Integer> lazyList = lazy.of(s);
-lazyList;
-```
 
 </details> 
 
 
 <details>
 <summary>Infinite LazyList</summary>
-(to be updated)
 
 </details>
 
@@ -827,7 +841,6 @@ lazyList;
 ***
 
 # Memoization 
-(to be updated)
 
 
 ***
@@ -1019,3 +1032,5 @@ IntStream.range(1, 100).parallel().boxed().collect(Collectors.toList()).size();
 - [Java Interface](https://www.w3schools.com/java/java_interface.asp)
 - [Java HashMap Tutorial with Examples](https://www.callicoder.com/java-hashmap)
 - [Lecture 7: Functions](https://nus-cs2030.github.io/1718-s2/lec07/index.html)
+- [Consumer](https://www.geeksforgeeks.org/java-8-consumer-interface-in-java-with-examples/)
+- [Java 8 BiFunction Examples](https://mkyong.com/java8/java-8-bifunction-examples/)
