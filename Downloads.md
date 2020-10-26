@@ -8,6 +8,17 @@ Download only the latest ISO (at the top).
 
 Fill in this survey after the first successful boot into Fedora-SoC (also for mac problems): [Fedora-SoC Survey](https://forms.gle/xXRbJQQwsjbz5Dxz6)
 
+## Version - c0d4530
+
+Changelog:
+- Fixed booting issue with Microsoft Surface Laptops
+- Fixed issue with end-pe asking for password
+- Added F5 hotkey for the browser to refresh page
+
+Links:
+* [Windows Machines](https://drive.google.com/file/d/1Exqa9f-ZWuSSPRgcumfZeG9a2z_-mTI0/view?usp=sharing)
+* [Mac Machines](https://drive.google.com/file/d/1RRDEoN2KWD6rC5QVFbaMI0sYcmPpSib5/view?usp=sharing)
+
 ## Version - d3ed0f7
 
 Changelog:
@@ -17,10 +28,6 @@ Changelog:
 - Removed `screen` command, use `tmux` instead. `screen` will be removed
 - Fixed issue with `switch-to-javadocs` where it cannot be executed in a `tmux` terminal
 - Use Fedora Media Writer for Windows instead of rufus
-
-Links:
-* [Windows Machines](https://drive.google.com/file/d/15kqWV6SXE_jiaTMlKHByRCGxBGG9NxYV/view?usp=sharing)
-* [Mac Machines](https://drive.google.com/file/d/1LlN67T61VvLpLPyRSuT7zqW9iQa5WS6d/view?usp=sharing)
 
 ## Version - 8fe7705
 
