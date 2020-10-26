@@ -17,7 +17,7 @@ Changelog:
 
 Links:
 * [Windows Machines](https://drive.google.com/file/d/1Exqa9f-ZWuSSPRgcumfZeG9a2z_-mTI0/view?usp=sharing)
-* [Mac Machines](https://drive.google.com/file/d/1RRDEoN2KWD6rC5QVFbaMI0sYcmPpSib5/view?usp=sharing)
+* [Mac Machines](https://drive.google.com/file/d/1XpW-IyP1YLgHFaXcS9BOCG3XwQct_YKO/view?usp=sharing)
 
 ## Version - d3ed0f7
 
