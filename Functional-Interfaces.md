@@ -75,6 +75,6 @@ bar(5).apply(25, 10); // returns 3
 
 ## Function Composition
 
-Two functions ```f``` and ```g``` can be composed using ```f.andThen(g)``` or ```g.compose(f)``` to get<a href="https://www.codecogs.com/eqnedit.php?latex=(g&space;\circ&space;f)&space;(x)&space;=&space;g(f(x))" target="_blank"><img src="https://latex.codecogs.com/gif.latex?(g&space;\circ&space;f)&space;(x)&space;=&space;g(f(x))" title="(g \circ f) (x) = g(f(x))" /></a>. 
+Two functions ```f``` and ```g``` can be composed using ```f.andThen(g)``` or ```g.compose(f)``` to get <a href="https://www.codecogs.com/eqnedit.php?latex=(g&space;\circ&space;f)&space;(x)&space;=&space;g(f(x))" target="_blank"><img src="https://latex.codecogs.com/gif.latex?(g&space;\circ&space;f)&space;(x)&space;=&space;g(f(x))" title="(g \circ f) (x) = g(f(x))" /></a>. 
 
 Note that the functions must be associative (i.e. <a href="https://www.codecogs.com/eqnedit.php?latex=h&space;\circ&space;(g&space;\circ&space;f)&space;=&space;(h&space;\circ&space;g)&space;\circ&space;f" target="_blank"><img src="https://latex.codecogs.com/gif.latex?h&space;\circ&space;(g&space;\circ&space;f)&space;=&space;(h&space;\circ&space;g)&space;\circ&space;f" title="h \circ (g \circ f) = (h \circ g) \circ f" /></a>)
