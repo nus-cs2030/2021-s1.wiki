@@ -20,33 +20,33 @@ Included with common type arguments (with wildcards).
 ## Implementing functional interfaces as method parameters
 
 We have the method returning the largest integer of three.
-```
+```java
 public int max3(int x, int y, int z, Comparator<Integer> f) { ... }
 ```
 
 - single use class (nested in parent class)
-```
+```java
 class IntegerComparison implements Comparator<Integer> {
     public int compare(Integer x, Integer y) {
         return x - y;
     }
 }
 int largestOfThree = max3(a, b, c, new IntegerComparison());
-```
+```java
 - anonymous class
-``` 
+```java
 int largestOfThree = max3(a, b, c, new Comparator<Integer>() {
     public int compare(Integer x, Integer y) {return x - y;}}
 );
 ```
 - lambda expression (N.B. only can be used with interfaces with SAM, as necessary for type inference)
     - types inferred from type argument in signature.
-```
+```java
 int largestOfThree = max3(a, b, c, (x, y) -> x - y); // least verbose
 int largestOfThree = max3(a, b, c, (Integer x, Integer y) -> {return x - y;}); // most verbose
 ```
 - Method reference
-```
+```java
 int largestOfThree = max3(a, b, c, Integer::compare);
 ```
 
@@ -60,7 +60,7 @@ In the expression ```(x, y) -> foo(x, y, z)```:
 
 The variables outside the scope (the free variables) must not be modified, as they must be looked up from the closure object in the heap during evaluation.
 
-```
+```java
 BiFunction<Integer, Integer, Integer> bar(Integer z) {
     BiFunction<Integer, Integer, Integer> r = (x, y) -> ((x - y) / z); // z is in enclosing scope
     // z++; 
