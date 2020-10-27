@@ -5,10 +5,11 @@ A functor should have:
 - ```make(U thing)```: a constructor, usually a static method
 - ```map(Function<? super T, ? extends U> f)```: transforms the payload, returns the transformed payload in a new Functor
 
-The functor should fulfill the contract as stated by the interface below: 
+An abstract Functor would be as follows: 
 ```java
-interface Functor<T> {
-    public <U> Functor<U> foo(Function<? super T, ? extends U> func);
+abstract class Functor<T> {
+    private T thing;
+    abstract public <U> Functor<U> foo(Function<? super T, ? extends U> func);
 }
 ```
 
@@ -25,9 +26,10 @@ A monad should have:
 
 ```flatmap``` helps us return a ```Monad<? extends U>``` instead of ```Monad<Monad<? extends U>>```, avoiding nesting.
 
-The functor should fulfill the contract as stated by the interface below: 
+An abstract Monad would be as follows: 
 ```java
-interface Monad<T> {
+abstract class Monad<T> {
+    private T thing;
     public <U> Monad<U> bar(Function<? super T, ? extends Monad<? extends U>> func);
 }
 ```
