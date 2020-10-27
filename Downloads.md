@@ -14,10 +14,11 @@ Changelog:
 - Fixed booting issue with Microsoft Surface Laptops
 - Fixed issue with end-pe asking for password
 - Added F5 hotkey for the browser to refresh page
+- Mac resolution workaround, to fix issues with screen resolution going off-screen
 
 Links:
-* [Windows Machines](https://drive.google.com/file/d/1Exqa9f-ZWuSSPRgcumfZeG9a2z_-mTI0/view?usp=sharing)
-* [Mac Machines](https://drive.google.com/file/d/1XpW-IyP1YLgHFaXcS9BOCG3XwQct_YKO/view?usp=sharing)
+* [Windows Machines](https://drive.google.com/file/d/1n0x-wjyZpV0XkaOvkSxELzZ0ofoiWTsK/view?usp=sharing)
+* [Mac Machines](https://drive.google.com/file/d/1cej0PAk7uD9PAdSPHoEZV8f01fwW--L-/view?usp=sharing)
 
 ## Version - d3ed0f7
 
