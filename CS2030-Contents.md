@@ -35,6 +35,7 @@
 
 <details>
 <summary><strong>Lecture 7 </strong> </summary>
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Functors-and-Monads-(and-Optional)"   target="_blank">Functional Interfaces</a><br/>
 
 </details>
 
