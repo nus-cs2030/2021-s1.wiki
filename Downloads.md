@@ -8,6 +8,15 @@ Download only the latest ISO (at the top).
 
 Fill in this survey after the first successful boot into Fedora-SoC (also for mac problems): [Fedora-SoC Survey](https://forms.gle/xXRbJQQwsjbz5Dxz6)
 
+## Version - e6925b8
+
+Changelog:
+- Fixed booting hanging due to insufficient RAM
+
+Links:
+* [PC Machines](https://drive.google.com/file/d/1OKMqi8TphJdNTEctVdD58fFNF17Wyi78/view?usp=sharing)
+* [Mac Machines](https://drive.google.com/file/d/1ghRmabXAYPvmnOoz3bol4SDVxAG3G-db/view?usp=sharing)
+
 ## Version - c0d4530
 
 Changelog:
@@ -15,10 +24,6 @@ Changelog:
 - Fixed issue with end-pe asking for password
 - Added F5 hotkey for the browser to refresh page
 - Mac resolution workaround, to fix issues with screen resolution going off-screen
-
-Links:
-* [Windows Machines](https://drive.google.com/file/d/1n0x-wjyZpV0XkaOvkSxELzZ0ofoiWTsK/view?usp=sharing)
-* [Mac Machines](https://drive.google.com/file/d/1cej0PAk7uD9PAdSPHoEZV8f01fwW--L-/view?usp=sharing)
 
 ## Version - d3ed0f7
 
