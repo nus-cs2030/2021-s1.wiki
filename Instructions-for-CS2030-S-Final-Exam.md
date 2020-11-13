@@ -1,8 +1,8 @@
 **The Final Exam will be held on Mon, 30 Nov 2020, from 5pm to 7pm (Singapore Time).** This will be synchronous, ie. everyone will start and end at the same time (except those who have been granted extra time).
 
-You will use the Fedora-SoC ISO for the Final Exam. This is still the best choice: it is secure, and automates many tasks for students and instructors. For proctoring, you will set up a separate laptop or phone that allows the invigilator to monitor you via Zoom. See [Proctoring Protocol](https://mysoc.nus.edu.sg/academic/e-exam-sop-for-students/#_proctoring_protocol). The Fedora-SOC ISO <u>does not have Zoom</u>, and is only meant to display the exam questions and accept your answers.
+You will use the Fedora-SoC ISO for the Final Exam. This is still the best choice: it is secure, and automates many tasks for students and instructors. For proctoring, you will set up a separate laptop or phone that allows the invigilator to monitor you via Zoom. See [Proctoring Protocol](https://mysoc.nus.edu.sg/academic/e-exam-sop-for-students/#_proctoring_protocol). The Fedora-SOC ISO <u>does not have Zoom</u>, and is only meant to display the exam questions and accept your answers. On this Zoom device, also set up Microsoft Teams as a backup, in case Zoom fails.
 
-This Zoom device also functions as a communication tool with your invigilator. <u>Thus, please enable audio so that you can hear announcements</u>. If you wish to ask questions, use Zoom chat to privately message your invigilator. 
+This Zoom device also functions as a communication tool with your invigilator. <u>Thus, please enable audio so that you can hear announcements</u>. If you wish to ask questions, use Zoom chat to privately message your invigilator.
 
 **The Fedora-SOC ISO automates the following tasks:**
 1. Connects you via VPN to the SOC network, and to your usual PE node.
@@ -15,7 +15,7 @@ This Zoom device also functions as a communication tool with your invigilator. <
 8. Uploads them to a Gmail account for redundancy.
 9. Displays a QR code as confirmation of a successful upload (you should take a picture of this QR code, for troubleshooting if necessary).
 
-The Fedora-SOC ISO does not use your webcam, and thus you need to set up a Zoom device. Also, it does not save any files on your laptop; instead, it saves them on your PE node.
+The Fedora-SOC ISO does not use your webcam, and thus you need to set up a Zoom device for proctoring and for communication. Also, it does not save any files on your laptop; instead, it saves them on your PE node.
 
 ## Before the Final Exam
 1. Read the [NUS Computing E-Exam Standard Operating Procedure (SOP).](https://mysoc.nus.edu.sg/academic/e-exam-sop-for-students/)
@@ -34,4 +34,7 @@ The Fedora-SOC ISO does not use your webcam, and thus you need to set up a Zoom 
 6. Listen out for any announcements on Zoom audio.
 7. When you have finished, manually trigger the "end-pe" process, which will perform the uploads of your files.
 8. Wait for the confirmation QR code. Take a picture of the QR code, for troubleshooting.
+9. **If you do not see the QR code, do not power down your laptop!!** It is busy attempting to upload your files, which may take a while due to network congestion. Please be patient.
+10. In case of any hardware/network/software failures, immediately inform your invigilator, who will advise you what to do. Do not panic. In case Zoom fails, use Microsoft Teams (on your phone).
 
+# Best wishes for your final exam!
