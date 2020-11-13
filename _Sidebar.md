@@ -52,7 +52,7 @@
 <details>
 <summary><strong>Final Examination</strong> </summary>
 
-<a href="https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-Final-Exams" target="_blank">Instructions for Final Exams</a><br/>
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam" target="_blank">Instructions for Final Exams</a><br/>
 
 </details>
 
