@@ -100,15 +100,17 @@ Upon successful login, you will see this screen and the PE will have started.
 You can view these commands by entering `start-pe`.
 
 ### Viewing Java Docs
-To open Java Docs for the first time, use `see-javadocs`.
+To open Java Docs, use `see-javadocs`.
 
 You will be asked if you want to continue to Javadocs. Enter `y` to continue, or `N` if you change your mind.
 
 ![fedora_see_javadocs](https://user-images.githubusercontent.com/65395269/96212834-39973580-0faa-11eb-8e25-f5bde1108e29.png)
 
-To go back to the command line interface, press Alt + A (PC) or Option + A (Mac).
+To go back to the command line interface, press Alt + A (PC) or Esc (Mac).
 
-To return to the Java Docs, press Alt + A (PC) or Option + A (Mac).
+PC users can return to the Java Docs by pressing Alt + A.
+
+To return to Java Docs on Mac, use `see-javadocs` again.
 
 ### Ending the PE
 When you are done with the PE, enter `end-pe` to stop the PE.
