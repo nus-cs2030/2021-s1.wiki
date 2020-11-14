@@ -2,14 +2,14 @@ This page will explain how to start up the PE on Fedora SoC.
 
 ## Important PE Instructions:
 1. [Logging in](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#logging-in)
-2. [Connecting to the Internet and VPN](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#connecting-to-the-internet-and-vpn)
-3. [Beginning the PE](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#beginning-the-pe)
-4. [Viewing Java Docs](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#viewing-java-docs)
-5. [Ending the PE](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#ending-the-pe)
+1. [Connecting to the Internet and VPN](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#connecting-to-the-internet-and-vpn)
+1. [Beginning the PE](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#beginning-the-pe)
+1. [Viewing Java Docs](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#viewing-java-docs)
+1. [Ending the PE](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#ending-the-pe)
 
 ## Miscellaneous Instructions:
-6. [Changing Keyboard Layout](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#changing-keyboard-layout)
-7. [Splitting screens](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#splitting-screens)
+1. [Changing Keyboard Layout](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#changing-keyboard-layout)
+1. [Splitting screens](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC#splitting-screens)
 
 ### Logging in
 
@@ -21,10 +21,23 @@ Your Fedora SoC version will be shown. Ensure that the version you are using is 
 
 ![fedora_version](https://user-images.githubusercontent.com/65395269/96693474-de09e500-13b9-11eb-9bc5-63986c935b05.png)
 
-
 Next, you need to choose a font size. Test out any integer from 0 - 8 and enter `q` when you are done.
 
 ![fedora_font_size](https://user-images.githubusercontent.com/65395269/94101255-1d4c2100-fe62-11ea-8850-df55bc83371c.png)
+
+If you are using a **Mac**, you will be asked to adjust your resolution.
+
+> PC users may skip to entering your NUSNET id.
+
+First, adjust the number of columns such that the `+` is at the right edge of your screen.
+
+![fedora_col_adjust](https://user-images.githubusercontent.com/65395269/99151411-f2e64980-26d5-11eb-9a76-b3356186d119.png)
+
+Then, adjust the number of rows such that the line `Adjust rows resolution (this should be the last line) or 'c' to continue:` is at the bottom edge of your screen.
+
+![fedora_row_adjust](https://user-images.githubusercontent.com/65395269/99151412-f37ee000-26d5-11eb-8ef8-38cd986344b3.png)
+
+> PC users resume here.
 
 Then, you will be asked to enter your NUSNET id `E0XXXXXX` (the 'E' has to be in uppercase).
 
@@ -143,12 +156,20 @@ loadkeys us
 ### Splitting screens
 If you want to split your screen (e.g. to use elinks on one side and vim on the other), first enter `tmux`.
 
-You should now see this on your screen.
+You should now see a green bar at the bottom of your screen.
 
-To split your screen vertically, press Ctrl + B (Control + B on Mac). Then press the press the `%` key.
+![tmux-begin](https://user-images.githubusercontent.com/65395269/99151413-f37ee000-26d5-11eb-8e58-07074bdf4db9.png)
 
-To split your screen horizontally, press Ctrl + B (Control + B on Mac). Then press the press the `"` key.
+To split your screen vertically, press `Ctrl + B` (`Control + B` on Mac). Then press the `%` key.
 
-To move between screens, press Ctrl + B (Control + B on Mac), then press the Up, Down, Left or Right key to navigate.
+![tmux-vertical](https://user-images.githubusercontent.com/65395269/99151408-f1b51c80-26d5-11eb-9336-a92c8244b5cd.png)
 
-To close a screen, press Ctrl + B (Control + B on Mac), then press the 'X' key. Then enter `y` to close or `n` if you change your mind.
+To split your screen horizontally, press `Ctrl + B` (`Control + B` on Mac). Then press the `"` key.
+
+![tmux-horizontal](https://user-images.githubusercontent.com/65395269/99151415-f4b00d00-26d5-11eb-959e-1d255bdc437b.png)
+
+To move between screens, press `Ctrl + B` (`Control + B` on Mac), then press the `Up`, `Down`, `Left` or `Right` key to navigate.
+
+To close a screen, press `Ctrl + B` (`Control + B` on Mac), then press the 'X' key. The bar at the bottom will turn orange and ask if you would like to `kill-pane X?`. Then enter `y` to close or `n` if you change your mind.
+
+![tmux-delete](https://user-images.githubusercontent.com/65395269/99151414-f4177680-26d5-11eb-8392-af372b400a08.png)
