@@ -1,12 +1,6 @@
 # Download links for Fedora-SoC
 
-Download only the latest ISO (at the top).
-
-> Note for Macs -- Known problems below, these problems are normal, report the problems using the survey listed below.
-> 1. Wifi Problems -- Use a usbc to ethernet/Wifi 
-> 1. Display TTY problems, some lines are not displayed -- use the command `clear`
-
-Fill in this survey after the first successful boot into Fedora-SoC (also for mac problems): [Fedora-SoC Survey](https://forms.gle/xXRbJQQwsjbz5Dxz6)
+(Use the exam iso for exams.)[https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030(S)-Final-Exam]
 
 ## Version - e6925b8
 
