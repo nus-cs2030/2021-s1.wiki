@@ -1,6 +1,6 @@
 # Download links for Fedora-SoC
 
-(Use the exam iso for exams.)[https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030(S)-Final-Exam]
+[Use the exam iso for exams.](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030(S)-Final-Exam)
 
 ## Version - e6925b8
 
