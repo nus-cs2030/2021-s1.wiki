@@ -11,7 +11,7 @@ This Zoom device also functions as a communication tool with your invigilator. <
 4. Displays the exam questions, and allows you to browse Java docs.
 5. Allows you to type in your answers into one or more text files, via the editor.
 6. Allows you to check the exam time that has elapsed.
-7. Uploads all your files and the screen capture video when the the exam is over (you need to trigger this manually).
+7. Uploads all your files and the screen capture video when the exam is over (you need to trigger this manually).
 8. Uploads them to a Gmail account for redundancy.
 9. Displays a QR code as confirmation of a successful upload (you should take a picture of this QR code, for troubleshooting if necessary).
 
@@ -19,12 +19,12 @@ The Fedora-SOC ISO does not use your webcam, and thus you need to set up a Zoom 
 
 # Fedora-SoC Exams
 
-## Downloads
+## Exam-V1 Downloads
 You have to use the latest version of the Exam ISO, download below.
 Please refer to [Creating the Fedora SoC bootable USB Stick](https://github.com/nus-cs2030/2021-s1/wiki/Creating-the-Fedora-SoC-bootable-USB-Stick) if needed.
 
-* [PC-Exam-V1]()
-* [MAC-Exam-V1]()
+* [PC Exam-V1]()
+* [MAC Exam-V1]()
 
 ## Before the Final Exam
 1. Read the [NUS Computing E-Exam Standard Operating Procedure (SOP).](https://mysoc.nus.edu.sg/academic/e-exam-sop-for-students/)
