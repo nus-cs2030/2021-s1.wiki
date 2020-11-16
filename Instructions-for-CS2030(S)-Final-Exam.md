@@ -20,7 +20,8 @@ The Fedora-SOC ISO does not use your webcam, and thus you need to set up a Zoom 
 # Fedora-SoC Exams
 
 ## Downloads
-You have to use the latest version of the Exam ISO, download below:
+You have to use the latest version of the Exam ISO, download below.
+Please refer to [Creating the Fedora SoC bootable USB Stick](https://github.com/nus-cs2030/2021-s1/wiki/Creating-the-Fedora-SoC-bootable-USB-Stick) if needed.
 
 * [PC-Exam-V1](https://drive.google.com/file/d/1x-8RjF3fhmnlYeQ6_gekeqGFc_fPSIUE/view?usp=sharing)
 * [MAC-Exam-V1](https://drive.google.com/file/d/1HsmkffClcyl9Zyo37yp-s5atxXRzGS6Q/view?usp=sharing)
