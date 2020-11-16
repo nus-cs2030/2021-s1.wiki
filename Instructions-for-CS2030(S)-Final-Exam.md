@@ -17,6 +17,14 @@ This Zoom device also functions as a communication tool with your invigilator. <
 
 The Fedora-SOC ISO does not use your webcam, and thus you need to set up a Zoom device for proctoring and for communication. Also, it does not save any files on your laptop; instead, it saves them on your PE node.
 
+# Fedora-SoC Exams
+
+## Downloads
+You have to use the latest version of the Exam ISO, download below:
+
+* [PC-Exam-V1](https://drive.google.com/file/d/1x-8RjF3fhmnlYeQ6_gekeqGFc_fPSIUE/view?usp=sharing)
+* [MAC-Exam-V1](https://drive.google.com/file/d/1HsmkffClcyl9Zyo37yp-s5atxXRzGS6Q/view?usp=sharing)
+
 ## Before the Final Exam
 1. Read the [NUS Computing E-Exam Standard Operating Procedure (SOP).](https://mysoc.nus.edu.sg/academic/e-exam-sop-for-students/)
 2. Prepare a thumb drive to install the Fedora-SOC ISO.
