@@ -13,10 +13,6 @@ Fill in this survey after the first successful boot into Fedora-SoC (also for ma
 Changelog:
 - Fixed booting hanging due to insufficient RAM
 
-Links:
-* [PC Machines](https://drive.google.com/file/d/1OKMqi8TphJdNTEctVdD58fFNF17Wyi78/view?usp=sharing)
-* [Mac Machines](https://drive.google.com/file/d/1ghRmabXAYPvmnOoz3bol4SDVxAG3G-db/view?usp=sharing)
-
 ## Version - c0d4530
 
 Changelog:
