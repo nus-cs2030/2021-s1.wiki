@@ -28,7 +28,7 @@ The Fedora-SOC ISO does not use your webcam, and thus you need to set up a Zoom 
 ## On the day of the Final Exam
 1. Setup all the necessary equipment and start the Zoom session around 4.30pm. The invigilator will take attendance. You will need to show your Student Card on Zoom.
 2. Boot into the Fedora-SOC ISO, adjust the font size, login to VPN, but stop at the step to connect to your PE node. 
-3. Your PE node will only open at 5pm, so you cannot connect any earlier.
+3. Your PE node will only open at 5pm, so you cannot connect any earlier. Wait for your invigilator to give you the go-ahead to login.
 4. Take the exam.
 5. Use Zoom chat to communicate with your invigilator.
 6. Listen out for any announcements on Zoom audio.
