@@ -16,7 +16,7 @@ String newName = name.replace("?", "!");
 ```
 In immutability, we shouldn't be able to change (set) the internal state of the object, we should only have read-only (get) methods. 
 
-There is a common misconception about the distinction between **immutable** and `final` in java, which is that just because an object's variables are all final does not mean it is immutable. `final` means that you can't modify the object's **reference** to point to another reference or object, but it's state can still be changed via Setter methods (e.g. setAge()). Whereas for immutability, the values for variables/Objects should not change (but it's reference can be changed). In order to enforce immutability, we have to create a new Object every time we want to change it's values.
+There is a common misconception about the distinction between **immutable** and `final` in java, which is that just because an object's variables are all final does not mean it is immutable. `final` means that you can't modify the object's **reference** to point to another reference or object, but it's state can still be changed via Setter methods (e.g. setAge()). Whereas for immutability, the **actual values** for variables/Objects should not change (but it's reference can be changed). In order to enforce immutability, we have to create a new Object every time we want to change it's values.
 
 ```java
 class Student {
