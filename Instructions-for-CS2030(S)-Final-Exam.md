@@ -26,8 +26,8 @@ We have created a short video below to go through the downloading and a tour of 
 You have to use the latest version of the Exam ISO, download below.
 Please refer to [Creating the Fedora SoC bootable USB Stick](https://github.com/nus-cs2030/2021-s1/wiki/Creating-the-Fedora-SoC-bootable-USB-Stick) if needed.
 
-* [PC Exam-V1]()
-* [MAC Exam-V1]()
+* [PC Exam-V1](https://drive.google.com/file/d/1umCwbgKgHP2R1lOCHvkaSfWDst89XayZ/view?usp=sharing)
+* [MAC Exam-V1](https://drive.google.com/file/d/18JihNlKoekZgXM2GVww2_AjKaoi5NrqV/view?usp=sharing)
 
 ## Before the Final Exam
 1. Read the [NUS Computing E-Exam Standard Operating Procedure (SOP).](https://mysoc.nus.edu.sg/academic/e-exam-sop-for-students/)
