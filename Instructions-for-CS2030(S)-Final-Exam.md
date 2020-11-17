@@ -19,7 +19,11 @@ The Fedora-SOC ISO does not use your webcam, and thus you need to set up a Zoom 
 
 # Fedora-SoC Exams
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/5TswSEwt0x8/0.jpg)](https://www.youtube.com/watch?v=5TswSEwt0x8)
+<iframe width="560" height="315"
+src="https://www.youtube.com/embed/5TswSEwt0x8" 
+frameborder="0" 
+allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" 
+allowfullscreen></iframe>
 
 ## Exam-V1 Downloads
 You have to use the latest version of the Exam ISO, download below.
