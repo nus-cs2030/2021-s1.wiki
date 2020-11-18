@@ -1,5 +1,5 @@
-# Welcome to the Meme Wiki
-Here, you can contribute all sorts of memes, be they related to CS2030 or not. 
+# Welcome to the Surreal Project
+Here, you can download a codecrunch-like project and attempt it for fun.
 
 Do Visit our Sister Page: [CS2030 Memes for Memorable Meme Learning](https://github.com/nus-cs2030/2021-s1/issues/43)
 
