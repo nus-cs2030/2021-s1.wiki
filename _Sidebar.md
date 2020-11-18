@@ -70,6 +70,6 @@
 <details>
 <summary><strong>Bonus Non-Codecrunch Projects/Labs</strong> </summary>
 
-<a href="https://github.com/nus-cs2030/2021-s1/wiki/Intro-to-the-CS2030-Meme-Wiki"  target="_blank">Surreal Project</a><br/>
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Surreal-Project"  target="_blank">Surreal Project</a><br/>
 
 </details>
