@@ -68,12 +68,8 @@
 </details>
 
 <details>
-<summary><strong>Memes For The Meme People</strong> </summary>
+<summary><strong>Bonus Non-Codecrunch Projects/Labs</strong> </summary>
 
-<a href="https://github.com/nus-cs2030/2021-s1/wiki/Intro-to-the-CS2030-Meme-Wiki"  target="_blank">Intro to the CS2030 Meme Wiki</a><br/>
-<a href="https://github.com/nus-cs2030/2021-s1/wiki/Memes-for-CS2030(S)"  target="_blank">Memes for CS2030(S)</a><br/>
-<a href="https://github.com/nus-cs2030/2021-s1/wiki/Memes-for-Other-Computing-Mods"  target="_blank">Memes for Other Computing Mods</a><br/>
-<a href="https://github.com/nus-cs2030/2021-s1/wiki/Memes-for-Other-Faculty-Mods"  target="_blank">Memes for Other Faculty Mods</a><br/>
-<a href="https://github.com/nus-cs2030/2021-s1/wiki/NUS-Memes"  target="_blank">NUS Memes</a><br/>
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Intro-to-the-CS2030-Meme-Wiki"  target="_blank">Surreal Project</a><br/>
 
 </details>
