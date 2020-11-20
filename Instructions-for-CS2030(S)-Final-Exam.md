@@ -49,4 +49,229 @@ Please refer to [Creating the Fedora SoC bootable USB Stick](https://github.com/
 9. **If you do not see the QR code, do not power down your laptop!!** It is busy attempting to upload your files, which may take a while due to network congestion. Please be patient.
 10. In case of any hardware/network/software failures, immediately inform your invigilator, who will advise you what to do. Do not panic. In case Zoom fails, use Microsoft Teams (on your phone).
 
+# Using Fedora-SOC
+This page will explain how to start up the PE on Fedora SoC.
+
+## Important PE Instructions:
+1. [Logging in](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#logging-in)
+1. [Connecting to the Internet and VPN](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#connecting-to-the-internet-and-vpn)
+1. [1 Hour Before the Exam](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#1-hour-before-the-exam)
+1. [Beginning the Exam](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#beginning-the-exam)
+1. [Viewing the Browser](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#viewing-the-browser)
+1. [Checking Internet Connection](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#checking-internet-connection)
+1. [Ending the Exam](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#ending-the-exam)
+
+## Miscellaneous Instructions:
+1. [Changing Keyboard Layout](1. [Beginning the PE](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#beginning-the-exam)#changing-keyboard-layout)
+1. [Splitting screens](1. [Beginning the PE](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#beginning-the-exam)#splitting-screens)
+
+### Logging in
+
+First, you will be prompted to log in. Log in with `CS2030`.
+
+![fedora_login](https://user-images.githubusercontent.com/65395269/94101256-1e7d4e00-fe62-11ea-8948-7ebdfd929762.png)
+
+Your Fedora SoC version will be shown. Ensure that the version you are using is the latest one found in the [Downloads page](https://github.com/nus-cs2030/2021-s1/wiki/Downloads) before proceeding to the next step. **Problems with previous versions will not be entertained.**
+
+![fedora_version](https://user-images.githubusercontent.com/65395269/96693474-de09e500-13b9-11eb-9bc5-63986c935b05.png)
+
+Next, you need to choose a font size. Test out any integer from 0 - 8 and enter `q` when you are done.
+
+![fedora_font_size](https://user-images.githubusercontent.com/65395269/94101255-1d4c2100-fe62-11ea-8850-df55bc83371c.png)
+
+If you are using a **Mac**, you will be asked to adjust your resolution.
+
+> PC users may skip to entering your NUSNET id.
+
+First, adjust the number of columns such that the `+` is at the right edge of your screen.
+
+![fedora_col_adjust](https://user-images.githubusercontent.com/65395269/99151411-f2e64980-26d5-11eb-9a76-b3356186d119.png)
+
+Then, adjust the number of rows such that the line `Adjust rows resolution (this should be the last line) or 'c' to continue:` is at the bottom edge of your screen.
+
+![fedora_row_adjust](https://user-images.githubusercontent.com/65395269/99151412-f37ee000-26d5-11eb-8ef8-38cd986344b3.png)
+
+> PC users resume here.
+
+Then, you will be asked to enter your NUSNET id `E0XXXXXX` (the 'E' has to be in uppercase).
+
+After entering, you will be asked to double check your NUSNET id, enter `y` if it is correct, and `N` if it is wrong.
+
+![fedora_nusnet](https://user-images.githubusercontent.com/65395269/94101257-1f15e480-fe62-11ea-9af0-12cb28f59372.png)
+
+If you have any issues and you are using a Mac, please report them [here](https://forms.gle/VoVNnxq6hvbbYnq87)
+
+### Connecting to the Internet and VPN
+
+**If you are already connected to the Internet:**
+
+You will asked to enter your password to connect to the VPN. Enter your NUSNET password and press Enter.
+
+![fedora_vpn](https://user-images.githubusercontent.com/65395269/94101269-21783e80-fe62-11ea-8d4c-9fedabbcb863.png)
+
+> DISCLAIMER: Your password will not be recorded, it will be directly uploaded to the authentication server.
+
+**If you are not connected to the Internet:**
+
+You will be asked to connect to the Internet. Press "enter".
+
+Use arrow keys to select Activate a connection and press Enter.
+
+![nmtui_activate](https://user-images.githubusercontent.com/65395269/94101299-289f4c80-fe62-11ea-8935-8973e7eb85ab.png)
+
+You will see a list of available Wi-Fi networks. Select the correct one and press Enter.
+
+![nmtui_select](https://user-images.githubusercontent.com/65395269/94101306-2a691000-fe62-11ea-897b-4477f713abe1.png)
+
+Once connected, there will be an asterisk (*) beside the Wi-Fi network to show that you are connected.
+
+![nmtui_activated](https://user-images.githubusercontent.com/65395269/94101305-29d07980-fe62-11ea-9d7e-09bb3a727a55.png)
+
+Then, scroll down the list until you see the section labelled VPN.
+
+Select NUSSTU-SoC and press Enter.
+
+![nmtui_activate_vpn](https://user-images.githubusercontent.com/65395269/94101302-2937e300-fe62-11ea-970c-ea1289859a20.png)
+
+You will be prompted for a password. Enter your NUSNET password and press Enter.
+
+> DISCLAIMER: Your password will not be recorded, it will be directly uploaded to the authentication server.
+
+![nmtui_vpn_pw](https://user-images.githubusercontent.com/65395269/94101308-2b01a680-fe62-11ea-8477-5dbc68ff4f99.png)
+
+Once connected, there will be an asterisk (*) beside NUSSTU-SoC to show that you are connected.
+
+![nmtui_vpn_done](https://user-images.githubusercontent.com/65395269/94101307-2b01a680-fe62-11ea-91ea-64a791044a8b.png)
+
+If successful, you are now connected to internet and NUS SoC VPN! Press `Esc` twice to exit nmtui.
+
+The system will then check if the version you are using is the latest version. If you are not using the latest version, you will be asked to download the latest version. If not, it will tell you that you are using the latest version (like below) and you may continue.
+
+![fedora_version_check](https://user-images.githubusercontent.com/65395269/99824974-66360280-2b91-11eb-82e8-49c8a3850c76.png)
+
+### 1 Hour Before the Exam
+
+1 hour before the exam, you will be asked to wait for the exam to start. The current time and time of the exam will be shown (like below).
+
+![fedora_exam_wait](https://user-images.githubusercontent.com/65395269/99825124-954c7400-2b91-11eb-8f76-76352393f8b6.png)
+
+While waiting, ensure that your exam setup is correct as per the instructions (e.g. logging into Zoom and setting up your camera). You are recommended to reach this stage before connecting to Zoom.
+
+### Beginning the Exam
+**Only connect to the PE node if the invigilator tells you to do so.** Then, enter your plab account and server `plabXXXX@peYYY`.
+
+![fedora_pe_login](https://user-images.githubusercontent.com/65395269/99825982-b6619480-2b92-11eb-9dff-69ef14eb6006.png)
+
+Then, you will be asked to enter your plab password.
+
+![fedora_plab](https://user-images.githubusercontent.com/65395269/94101262-20471180-fe62-11ea-812d-b58c47b6b413.png)
+
+> After entering your password, the exam will automatically begin.
+
+> DISCLAIMER: Your screen will be recorded during the PE for invigilation purposes.
+
+Upon successful login, you will see the screen below. Your screen will blink once and then show the screen again.
+
+![fedora_help_screen](https://user-images.githubusercontent.com/65395269/99826218-06405b80-2b93-11eb-8bf2-fa64bf264a91.png)
+ 
+You can view these commands again at any time by entering `help-pe`.
+
+### Viewing the Browser
+To open the browser, use `see-browser`.
+
+You will be asked if you want to continue to the browser. Enter `y` to continue, or `N` if you change your mind.
+
+![fedora_see_browser](https://user-images.githubusercontent.com/65395269/99826543-7818a500-2b93-11eb-88e6-1fb740a7f496.png)
+
+To refresh the browser page, press `F5`.
+
+To go back to the terminal, press `Esc` or `` ` ``.
+
+For PC users, you can return to the Browser by pressing `Ctrl+ Alt + F2`. Mac users can return to the browser by using `see-browser` or `switch-to-browser`.
+
+The browser will look like this:
+
+![fedora_browser](https://user-images.githubusercontent.com/65395269/99827304-6edc0800-2b94-11eb-9e4c-0df82aee6bf9.png)
+
+#### Viewing the Exam Question
+The browser will open on the exam question page where you will be able to view the exam question. You can also return to the question by click on the `Exam Qn` tab at the top of the screen.
+
+![fedora_exam_qn](https://user-images.githubusercontent.com/65395269/99827943-3ee13480-2b95-11eb-93df-f175811749bf.png)
+
+You may still use `elinks` to view the `index.html` file in the terminal.
+
+#### Viewing JavaDocs
+To view the Java Documentation, click on the `JavaDocs` tab at the top of the screen.
+
+![fedora_javadocs](https://user-images.githubusercontent.com/65395269/99829837-c760d480-2b97-11eb-811f-4df2126b4fef.png)
+
+#### Asking Questions
+If you need to ask the CS2030 Teaching Team any questions regarding the exam, click on the `Ask a Qn` tab at the top of the screen. You will be shown a chat box to communicate with the teaching team.
+
+![fedora_ask_qn](https://user-images.githubusercontent.com/65395269/99828304-be6f0380-2b95-11eb-98d5-bf5b87a0e641.png)
+
+#### Zooming In and Out of the Browser
+To zoom in or out of the browser page, you can use the `Zoom +` and `Zoom -` buttons at the top right of the screen to zoom in and zoom out respectively.
+
+![fedora_zoom](https://user-images.githubusercontent.com/65395269/99828653-30474d00-2b96-11eb-92d2-24e8e3f8ebae.png)
+
+
+### Checking Internet Connection
+At any point in time, if you want to check or connect to a network, you can enter `nmtui` to open the blue UI to manage your networks that was used in ["Connecting to the Internet and VPN"](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#connecting-to-the-internet-and-vpn).
+
+### Ending the Exam
+When you are done and would like to submit your answers, enter `end-pe` to stop the exam.
+
+You will be asked to confirm if you want to exit. Enter `y` to confirm, enter `N` if you don't want to end yet.
+
+![fedora_end_pe](https://user-images.githubusercontent.com/65395269/99829231-fd518900-2b96-11eb-89f0-c67e5357eaf8.png)
+
+After this point, your home directory will not be accessible and your files will be automatically uploaded for you.
+
+You will receive the message below when the upload is complete.
+
+![fedora_upload](https://user-images.githubusercontent.com/65395269/94101266-21783e80-fe62-11ea-89f2-f785e56403e2.png)
+
+Type and enter `check-submission` to get a QR code for your submission. If you see a QR code, it means your upload was successful.
+
+Take a picture of the QR code like the image below and keep it.
+
+![fedora_qr](https://user-images.githubusercontent.com/65395269/99829511-58837b80-2b97-11eb-9650-cbef67d1d09a.png)
+
+If you do not see a QR code, just wait and ask for help on the Zoom chat.
+
+You may now power off your machine.
+
+Congratulations! You have completed the exam!
+
+### Changing Keyboard Layout
+
+The default keyboard layout may not be correct for your machine. View all available keyboard layouts using the command `localectl list-keymaps | less`
+
+Set your desired keyboard layout using `loadkeys`, referencing the layout from the previous command. 
+For example, to set the US keyboard:
+```
+loadkeys us
+```
+### Splitting screens
+If you want to split your screen (e.g. to use `elinks` on one side and vim on the other), first enter `tmux`.
+
+You should now see a green bar at the bottom of your screen.
+
+![tmux-begin](https://user-images.githubusercontent.com/65395269/99151413-f37ee000-26d5-11eb-8e58-07074bdf4db9.png)
+
+To split your screen vertically, press `Ctrl + B` (`Control + B` on Mac). Then press the `%` key.
+
+![tmux-vertical](https://user-images.githubusercontent.com/65395269/99151408-f1b51c80-26d5-11eb-9336-a92c8244b5cd.png)
+
+To split your screen horizontally, press `Ctrl + B` (`Control + B` on Mac). Then press the `"` key.
+
+![tmux-horizontal](https://user-images.githubusercontent.com/65395269/99151415-f4b00d00-26d5-11eb-959e-1d255bdc437b.png)
+
+To move between screens, press `Ctrl + B` (`Control + B` on Mac), then press the `Up`, `Down`, `Left` or `Right` key to navigate.
+
+To close a screen, press `Ctrl + B` (`Control + B` on Mac), then press the `X` key. The bar at the bottom will turn orange and ask if you would like to `kill-pane X?`. Then enter `y` to close or `n` if you change your mind.
+
+![tmux-delete](https://user-images.githubusercontent.com/65395269/99151414-f4177680-26d5-11eb-8392-af372b400a08.png)
+
 # Best wishes for your final exam!
