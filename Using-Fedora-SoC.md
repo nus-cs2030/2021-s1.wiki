@@ -89,7 +89,7 @@ Once connected, there will be an asterisk (*) beside NUSSTU-SoC to show that you
 
 ![nmtui_vpn_done](https://user-images.githubusercontent.com/65395269/94101307-2b01a680-fe62-11ea-91ea-64a791044a8b.png)
 
-If successful, you are now connected to internet and NUS SoC VPN! Press ESC twice to exit nmtui.
+If successful, you are now connected to internet and NUS SoC VPN! Press `Esc` twice to exit nmtui.
 
 ### Beginning the PE
 You will be asked if you would like to connect to the PE, enter `y` to connect, and `N` otherwise.
@@ -113,17 +113,15 @@ Upon successful login, you will see this screen and the PE will have started.
 You can view these commands by entering `start-pe`.
 
 ### Viewing Java Docs
-To open Java Docs, use `see-javadocs`.
+To open Java Docs, use `see-browser`.
 
-You will be asked if you want to continue to Javadocs. Enter `y` to continue, or `N` if you change your mind.
+You will be asked if you want to continue to the browser. Enter `y` to continue, or `N` if you change your mind.
 
 ![fedora_see_javadocs](https://user-images.githubusercontent.com/65395269/96212834-39973580-0faa-11eb-8e25-f5bde1108e29.png)
 
-To go back to the command line interface, press Alt + A (PC) or Esc (Mac).
+To go back to the command line interface, press `Esc` or `.
 
-PC users can return to the Java Docs by pressing Alt + A.
-
-To return to Java Docs on Mac, use `see-javadocs` again.
+You can return to the Java Docs by pressing `Ctrl+ Alt + F2`.
 
 ### Ending the PE
 When you are done with the PE, enter `end-pe` to stop the PE.
