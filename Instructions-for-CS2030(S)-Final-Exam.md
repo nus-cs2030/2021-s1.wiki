@@ -63,7 +63,7 @@ This page will explain how to start up the PE on Fedora SoC.
 
 ## Miscellaneous Instructions:
 1. [Changing Keyboard Layout](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#changing-keyboard-layout)
-1. [Splitting screens](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#splitting-screens)
+1. [Splitting Screens](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#splitting-screens)
 
 ### Logging in
 
@@ -253,7 +253,7 @@ For example, to set the US keyboard:
 ```
 loadkeys us
 ```
-### Splitting screens
+### Splitting Screens
 If you want to split your screen (e.g. to use `elinks` on one side and vim on the other), first enter `tmux`.
 
 You should now see a green bar at the bottom of your screen.
