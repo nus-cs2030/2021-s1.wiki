@@ -62,8 +62,8 @@ This page will explain how to start up the PE on Fedora SoC.
 1. [Ending the Exam](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#ending-the-exam)
 
 ## Miscellaneous Instructions:
-1. [Changing Keyboard Layout](1. [Beginning the PE](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#beginning-the-exam)#changing-keyboard-layout)
-1. [Splitting screens](1. [Beginning the PE](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#beginning-the-exam)#splitting-screens)
+1. [Changing Keyboard Layout](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#changing-keyboard-layout)
+1. [Splitting screens](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#splitting-screens)
 
 ### Logging in
 
