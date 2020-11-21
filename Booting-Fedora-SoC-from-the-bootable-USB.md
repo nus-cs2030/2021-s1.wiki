@@ -38,7 +38,7 @@ If you selected "Start Fedora Soc", your machine will start booting into Fedora 
 
 And you've successfully booted into Fedora SoC!
 
-Now, follow [this guide](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC) to start up the PE on Fedora SoC.
+Now, follow [this guide](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#using-fedora-soc) to start up Fedora SoC.
 
 ## Mac
 Refer to the following steps to boot Fedora SoC from the bootable USB stick on a Mac.
@@ -91,4 +91,4 @@ If you selected "Start Fedora Soc", your machine will start booting into Fedora 
 
 And you've successfully booted into Fedora SoC!
 
-Now, follow [this guide](https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC) to start up the PE on Fedora SoC.
+Now, follow [this guide](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#using-fedora-soc) to start up Fedora SoC.
