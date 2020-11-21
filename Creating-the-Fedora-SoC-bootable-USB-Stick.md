@@ -9,7 +9,7 @@ Creating a bootable Fedora-SoC USB stick from Microsoft Windows, Apple's MacOS o
 * A USB stick with a minimum capacity of 4GB
 * A machine running Windows/MacOS/Linux
 * An internet connection
-* [The Fedora-SoC ISO image](https://github.com/nus-cs2030/2021-s1/wiki/Downloads)
+* [The Fedora-SoC ISO image](https://github.com/nus-cs2030/2021-s1/wiki/Instructions-for-CS2030%28S%29-Final-Exam#exam-v1-downloads)
 
 Before you begin, **create a backup of the files in your USB stick, as your USB stick will be wiped**.
 
