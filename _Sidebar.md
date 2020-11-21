@@ -60,10 +60,8 @@
 <details>
 <summary><strong>Fedora-SoC iso</strong> </summary>
 
-<a href="https://github.com/nus-cs2030/2021-s1/wiki/Downloads"  target="_blank">Downloads</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Creating-the-Fedora-SoC-bootable-USB-Stick"  target="_blank">Creating the Fedora SoC bootable USB Stick</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Booting-Fedora-SoC-from-the-bootable-USB"  target="_blank">Booting Fedora SoC from the bootable USB</a><br/>
-<a href="https://github.com/nus-cs2030/2021-s1/wiki/Using-Fedora-SoC"  target="_blank">Using Fedora SoC</a><br/>
 
 </details>
 
