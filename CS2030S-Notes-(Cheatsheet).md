@@ -1,5 +1,5 @@
 # Introduction 
-Hello all! I was wildly confused about these topics when they were first introduced. Here are some resources that have helped me and I hope that they will be useful to you as well! This page comprises of topics covered up till week 11. 
+Hello all! I was wildly confused about these topics when they were first introduced. Here are some resources that have helped me and I hope that they will be useful to you as well! 
 
 ***
 
@@ -16,7 +16,7 @@ String newName = name.replace("?", "!");
 ```
 In immutability, we shouldn't be able to change (set) the internal state of the object, we should only have read-only (get) methods. 
 
-There is a common misconception about the distinction between **immutable** and `final` in java, which is that just because an object's variables are all final does not mean it is immutable. `final` means that you can't modify the object's **reference** to point to another reference or object, but it's state can still be changed via Setter methods (e.g. setAge()). Whereas for immutability, the **actual values** for variables/Objects should not change (but it's reference can be changed). In order to enforce immutability, we have to create a new Object every time we want to change it's values.
+There is a common misconception about the distinction between **immutable** and `final` in java, which is that just because an object's variables are all final does not mean it is immutable. `final` means that you can't modify the object's **reference** to point to another reference or object, but its state can still be changed via Setter methods (e.g. setAge()). Whereas for immutability, the **actual values** for variables/Objects should not change (but it's reference can be changed). In order to enforce immutability, we have to create a new Object every time we want to change its values.
 
 ```java
 class Student {
@@ -844,7 +844,34 @@ Here are some helpful links regarding Optional:
 ***
 
 # Memoization 
+Memoization ensures that a method doesn't run for the same inputs more than once. This is done by keeping a record of the results for the given inputs (usually in a hashmap). This is a popular example demonstrating a simple recursive method for computing the nth Fibonacci number:
+```java
+// Fibonacci without Memoization
+// In the code below without memoization, we are calculating fibonacci number for 2 and 3 more than once. 
+// To prevent duplication, we can cache the results (i.e. memoization).
+public int fibonacci(int n){
+    if(n == 0) return 0;
+    if(n == 1) return 1;
+    System.out.println("Calculating fibonacci number for: "+n);
+    return (fibonacci(n-1) + fibonacci(n-2));	
+}
 
+private Map<Integer, Integer> memoizeTable = new HashMap<>(); 
+
+// Fibonacci with Memoization
+public int fibonacciMemoize(int n) {
+    if(n == 0) return 0;
+    if(n == 1) return 1;
+    if(this.memoizeTable.containsKey(n)) {
+        System.out.println("Getting value from computed result for "+n);
+	return this.memoizeTable.get(n);
+    }
+    int result = fibonacciMemoize(n-1)+ fibonacciMemoize(n-2);
+    System.out.println("Putting result in cache for "+n);
+    this.memoizeTable.put(n, result);
+    return result;
+}
+```
 
 ***
 
@@ -1024,6 +1051,169 @@ IntStream.range(1, 100).parallel().boxed().collect(Collectors.toList()).size();
 
 ***
 
+# Asynchronous Programming 
+
+<details>
+<summary>Sychronous vs Asynchronous programming</summary>
+
+```java
+// Synchronous 
+public static void main(String[] args) {
+    System.out.println("Before calling compute()");
+    new UnitTask(Integer.valueOf(args[0])).compute(); 
+    System.out.println("After calling compute()");
+}
+
+// Asynchronous - create a thread that runs the compute method 
+// We can create a new thread to perform any operation asynchronously. 
+public static void main(String[] args) {
+    Systenm.out.println("Before calling compute()");
+    Thread t = new Thread( 
+        () -> new UnitTask(Integer.valueOf(args[0])).compute();
+    t.start();
+    System.out.println("after calling compute()");
+}
+
+// another example: 
+int num = 5; 
+Thread newThread = new Thread(() -> { 
+    System.out.println("Factorial of " + number + " is: " + factorial(num));
+});
+newThread.start();
+```
+
+## Asynchronous programming
+Besides thread creation shown in the code above:
+### Busy waiting 
+A busy-waiting loop can be used to wait for a thread to complete. 
+
+
+### Thread completion 
+#### `join` method 
+The join method is similar to the get method, but it throws an unchecked exception in case the thread is not complete. 
+
+</details>
+
+<details>
+<summary>Callback</summary>
+The conventional way of creating a listener is via an interface 
+Motivated by Observer pattern which addresses the issue of tight coupling using Inversion of Control 
+- Listener(s) (or observers) are included in the thread 
+- Thread notifies the listener(s) when execution completes 
+- Tasks dependent on the completion of execution of the thread can be initiated as part of the notification 
+
+### Callback via Listener 
+```java
+// Example given in Lecture 12 slides 
+class Async<T> { 
+    Thread thread;
+    Listener listener;
+    Async<T> doThis(Runnable r) {
+        thread = new Thread(() -> r.run()); 
+        thread.start();
+        return this;
+    }
+    Async<T> thenDoThis(Listener listener) { 
+        this.listener = listener;
+        return this;
+    }
+    void join() { 
+        try {
+            this.thread.join();
+        } catch (InterruptedException e) { } 
+        this.listener.notifyListener();
+    }
+} 
+```
+
+### Callback via Function 
+While the thread is executing, client proceeds to execute independent tasks. 
+Async class is a promise that a value will be returned so that a value can be obtained, or callback can be executed. 
+
+```java
+// Example given in Lecture 12 slides 
+class Async<T> { 
+    Thread thread;
+    T value; 
+    Function<T,T> listener; // Function instead of Listener 
+    Async<T> doThis(Supplier<T> s) { // Supplier instead of Runnable 
+        thread = new Thread(() -> {
+            this.value = s.get(); 
+        });
+        this.thread.start();
+        return this;
+    }
+    Async<T> thenDoThis(Function<T,T> listener) { 
+        this.listener = listener;
+        return this;
+    }
+    T join() { // returns T instead of void
+        try {
+            this.thread.join();
+            this.value = this.listener.apply(this.value);
+        } catch (InterruptedException e) { } 
+        return value;
+    }
+}
+```
+
+### Callbacks via Chaining `CompletionStages` 
+CompletableFuture provides the static CompletableFuture constructors (supplyAsync and runAsync), CompletionStage provides other callback methods: 
+- thenAccept(Consumer<? super T>) action
+- thenApply(Function<? super T, ? extends U> func
+- thenCombine(CompletionStage<? extends U> other, BiFunction<? super T, ? super U, ? extends V> func) 
+- thenCompose(Function<? super T, ? extends CompletableStage<U> > func)
+
+</details>
+
+
+<details>
+<summary>CompletableFuture</summary>
+CompletableFuture is a Functor as well as a Monad. 
+CompletableFuture provides various methods like supplyAsync, runAsync, and thenApplyAsync for asynchronous programming. 
+Instead of using threads which has a join method to combine threads, CompletableFuture can execute a method in a different thread than the main thread. 
+
+Instead of copying various examples and explanations, [this](https://www.baeldung.com/java-completablefuture) is a helpful link on CompletableFuture.
+</details>
+
+
+<details>
+<summary>Converting Synchronous to Asynchronous</summary>
+
+```java
+int y = bar(x);
+int z = foo(y);
+
+// can be simplified to: 
+int z = bar(foo(y));
+
+// bar is defined as: 
+int bar(int x) {
+    return x;
+}
+
+// asynchronous version: 
+int z = fooAsync(5).thenApply(i -> bar(i)).join();
+
+// suppose bar is asynchronous as well: 
+CompletableFuture<Integer> barAsync(int x) {
+    return CompletableFuture.completedFuture.completedFuture(x);
+}
+
+// asynchronous version:
+/* use thenCompose so that the CompletableFuture result is 'flattened'. 
+thenApply is to thenCompose like map is to flatMap in Optional and Stream 
+thenApply would return a nested promise i.e. <CompletableFuture<CompletableFuture></code>
+thenCompose would return the 'flattened' result */ 
+int z = barAsync(5).thenCompose(y -> fooAsync(y)).join();
+```
+
+</details>
+
+
+***
+
+
 # Other useful resources 
 - [Understanding classes and objects](https://www.ncl.ucar.edu/Document/HLUs/User_Guide/classes/classoview.shtml)
 - [How to access methods from another class](https://stackoverflow.com/questions/6576855/java-how-to-access-methods-from-another-class)
@@ -1037,3 +1227,5 @@ IntStream.range(1, 100).parallel().boxed().collect(Collectors.toList()).size();
 - [Lecture 7: Functions](https://nus-cs2030.github.io/1718-s2/lec07/index.html)
 - [Consumer](https://www.geeksforgeeks.org/java-8-consumer-interface-in-java-with-examples/)
 - [Java 8 BiFunction Examples](https://mkyong.com/java8/java-8-bifunction-examples/)
+- [Memoization example in java](https://java2blog.com/memoization-example-java/)
+- [Guide to Java's Future and CompletableFuture](https://thepracticaldeveloper.com/differences-between-completablefuture-future-and-streams/)
