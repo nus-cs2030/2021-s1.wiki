@@ -1,3 +1,10 @@
+**The Exam Protocol has changed.** We will not be using Fedora ISO, nor the PE nodes. Read the new Protocol here:
+[https://luminus.nus.edu.sg/download/5122358d-bfd0-4c67-81df-af22d9cc59c8?name=cs2030-exam-protocol.pdf](https://luminus.nus.edu.sg/download/5122358d-bfd0-4c67-81df-af22d9cc59c8?name=cs2030-exam-protocol.pdf)
+
+The protocol below is the old one, left here for archival purpose. Please ignore.
+
+***
+
 **The Final Exam will be held on Mon, 30 Nov 2020, from 5pm to 7pm (Singapore Time).** This will be synchronous, ie. everyone will start and end at the same time (except those who have been granted extra time).
 
 You will use the Fedora-SoC ISO for the Final Exam. This is still the best choice: it is secure, and automates many tasks for students and instructors. For proctoring, you will set up a separate laptop or phone that allows the invigilator to monitor you via Zoom. See [Proctoring Protocol](https://mysoc.nus.edu.sg/academic/e-exam-sop-for-students/#_proctoring_protocol). The Fedora-SOC ISO <u>does not have Zoom</u>, and is only meant to display the exam questions and accept your answers. On this Zoom device, also set up Microsoft Teams as a backup, in case Zoom fails.
