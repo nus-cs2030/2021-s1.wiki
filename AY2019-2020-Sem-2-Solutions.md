@@ -42,3 +42,17 @@ Book bk = new Book("Book Title", "Sam");
 Borrower br = new Borrower("John", 1234);
 lib.loanBook(bk, br)
 ```
+
+### Question 3 Assertions 
+
+``` 
+public double calculateInterest(double balance, double rate) {
+    assert balance > 0 : "Insufficient balance";
+    assert rate >= 0 && rate <= 1.0 : "Wrong rate";
+
+    ... Interest Calculation Code
+    
+    assert result <= 50 && result >= 0: "Invalid interest";
+}
+```
+
