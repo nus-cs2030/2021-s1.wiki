@@ -40,7 +40,7 @@ class Student{
 ```
 
 Using **Comparable interface** we need to implement Comparable interface and override the compareTo() method.
-Lets implement Comparable interface and override compareTo() method so that it can be sorted by ascending order of GPA.
+Lets implement Comparable interface and override compareTo() method so that it can be sorted by descending order of GPA.
 
 ```java
 class Student implements Comparable<Student>{
