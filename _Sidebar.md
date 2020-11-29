@@ -46,7 +46,7 @@
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Lambda-Expression" target="_blank">Lambda-Expression</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Single-Abstract-Method-(SAM)" target="_blank">Single Abstract Method (SAM)</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Method-Reference" target="_blank">Method Reference</a><br/>
-<a href="https://github.com/nus-cs2030/2021-s1/wiki/Functional-Interface" target="_blank">Functional Interface</a><br/>
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Functional-Interfaces-2" target="_blank">Functional Interfaces 2</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Simple-Usage-of-Sandbox" target="_blank">Simple Usage of Sandbox</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Functional-Programming" target="_blank">Functional Programming</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Calculator-With-Functor" target="_blank">Calculator With Functor</a><br/>
