@@ -37,8 +37,8 @@
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Comparable-vs-Comparator"   target="_blank">Comparable vs Comparator</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Notes-on-CompletableFuture"   target="_blank">Summary of completable future</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/CS2030S-Notes-(Cheatsheet)"   target="_blank">CS2030S Notes</a><br/>
-<a href="https://github.com/nus-cs2030/2021-s1/wiki/ELI5:-Optional.map-vs-Optional.flatMap"   target="_blank">ELI5 Optional.map vs Optional.flatMap</a><br/>
-<a href="https://github.com/nus-cs2030/2021-s1/wiki/PECS-Example-Code"   target="_blank">Function<? super Input, ? extends Output> Example Code</a><br/>
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/ELI5:-Optional.map-vs-Optional.flatMap" target="_blank">ELI5 Optional.map vs Optional.flatMap</a><br/>
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/PECS-Example-Code" target="_blank">PECS Example Code</a><br/>
 
 </details>
 
