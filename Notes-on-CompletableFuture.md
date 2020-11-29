@@ -309,7 +309,7 @@ Output:\
 `03:49:58.102536 (ForkJoinPool.commonPool-worker-3) Starting future3`\
 `03:49:59.102378 (ForkJoinPool.commonPool-worker-1) Result: Future1!`
 
-As you can see from the output, all the tasks will be processed but only the one executed the fasetest will be passed to the thenAccept(). 
+As you can see from the output, all the tasks will be processed but only the one executed the fastest will be passed to the thenAccept(). 
 
 
 ## allOf()
