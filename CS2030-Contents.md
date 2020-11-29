@@ -59,8 +59,9 @@
 </details>
 
 <details>
-<summary><strong>Lecture 11</strong> </summary>
-
+<summary><strong>Lecture 11</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Stream">Stream</a><br/>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Parallel-Stream">Parallel Stream</a>
 </details>
 
 <details>
