@@ -69,8 +69,8 @@
 </details>
 
 <details>
-<summary><strong>Lecture 13 </strong> </summary>
-
+<summary><strong>Lecture 13</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Mind-Map">Mind Map</a>
 </details>
 
 <details>
