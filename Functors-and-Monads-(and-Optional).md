@@ -49,7 +49,7 @@ Several useful methods in ```Optional<T>```:
  - for running actions with ```void``` return types.
 - or, orElse, orElseGet, orElseThrow
  - ```or(Supplier<? extends Optional<? extends T>> s)```: returns the Optional from ```s.get()```.
- - ```orElse(T thing): returns ```thing```, which is eagerly evaluated, unlike ```or``` and ```orElseGet``` which take in Suppliers.
+ - ```orElse(T thing)```: returns ```thing```, which is eagerly evaluated, unlike ```or``` and ```orElseGet``` which take in Suppliers.
  - ```orElseGet(Supplier<? extends T> supplier)```: returns type T ```thing``` lazily, unlike ```orElse```.
  - ```orElseThrow```
    - no parameter provided: throws NoSuchElementException
