@@ -39,7 +39,8 @@
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/CS2030S-Notes-(Cheatsheet)"   target="_blank">CS2030S Notes</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/ELI5:-Optional.map-vs-Optional.flatMap" target="_blank">ELI5 Optional.map vs Optional.flatMap</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/PECS-Example-Code" target="_blank">PECS Example Code</a><br/>
-
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Functional-Programming" target="_blank">Functional Programming</a><br/>
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Calculator-With-Functor" target="_blank">Calculator With Functor</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Eager-Evaluation-VS-Lazy-Evaluation" target="_blank">Eager Evaluation VS Lazy Evaluation</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Simple-Usage-of-Lazy-Evaluation" target="_blank">Simple Usage of Lazy Evaluation</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Lazy-Evaluation-for-LazyList" target="_blank">Lazy Evaluation for LazyList</a><br/>
