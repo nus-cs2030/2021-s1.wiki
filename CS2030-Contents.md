@@ -39,8 +39,12 @@
 
 <details>
 <summary><strong>Lecture 7 </strong> </summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Calculator">Calculator</a><br/>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Lambda-Expression">Lambda Expression</a><br/>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Single-Abstract-Method-(SAM)">Single Abstract Method (SAM)</a><br/>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Method-Reference">Method Reference</a><br/>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Functional-Interface">Functional Interface</a>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Functors-and-Monads-(and-Optional)"   target="_blank">Functors and Monads (and Optional)</a><br/>
-
 </details>
 
 <details>
