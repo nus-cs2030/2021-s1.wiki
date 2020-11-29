@@ -33,6 +33,11 @@
 </details>
 
 <details>
+<summary><strong>Interlude</strong></summary>
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Exception-Handling" target="_blank">Exception Handling</a><br/>
+</details>
+
+<details>
 <summary><strong>Lecture 6 </strong> </summary>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Functional-Interfaces"   target="_blank">Functional Interfaces</a><br/>
 
