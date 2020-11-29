@@ -154,7 +154,7 @@ As you can see from the output above, the one with thenAccept returns null.
 
 ## thenCompose() : Perform multiple tasks in sequence
 
-**thenCompose()** plays the role of creating one CompletableFuture form two CompletableFutures like a chain.\
+**thenCompose()** plays the role of creating one CompletableFuture from two CompletableFutures like a chain.\
 When the result of the first CompletableFuture is returned, the result is transmitted to the second CompletableFuture and the jobs are processed sequentially.\
 It takes in a function that returns CompletableFutures as an argument.\
 *it is equivalent to flatmap
