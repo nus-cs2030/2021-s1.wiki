@@ -63,6 +63,7 @@
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Notes-on-CompletableFuture-2" target="_blank">Notes on CompletableFuture 2</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Simple-Usage-of-CompletableFuture" target="_blank">Simple Usage of CompletableFuture</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Mind-Map" target="_blank">Mind Map</a><br/>
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Exception-Handling" target="_blank">Exception Handling</a><br/>
 </details>
 
 <details>
