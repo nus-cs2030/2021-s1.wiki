@@ -40,6 +40,8 @@
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/ELI5:-Optional.map-vs-Optional.flatMap" target="_blank">ELI5 Optional.map vs Optional.flatMap</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/PECS-Example-Code" target="_blank">PECS Example Code</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Java-Collection-Framework-(Iterator)" target="_blank">Java Collection Framework (Iterator)</a><br/>
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Generic" target="_blank">Generic</a><br/>
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Generic-Type-Parameter-and-Generic-Wildcard" target="_blank">Generic Type Parameter and Generic Wildcard</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Calculator" target="_blank">Calculator</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Lambda-Expression" target="_blank">Lambda-Expression</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Single-Abstract-Method-(SAM)" target="_blank">Single Abstract Method (SAM)</a><br/>
