@@ -44,8 +44,9 @@
 </details>
 
 <details>
-<summary><strong>Lecture 8 </strong> </summary>
-
+<summary><strong>Lecture 8</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Functional-Programming">Functional Programming</a><br/>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Calculator-With-Functor">Calculator With Functor</a>
 </details>
 
 <details>
