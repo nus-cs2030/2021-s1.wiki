@@ -49,8 +49,9 @@
 </details>
 
 <details>
-<summary><strong>Lecture 9 </strong> </summary>
-
+<summary><strong>Lecture 9</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Eager-Evaluation-VS-Lazy-Evaluation">Eager Evaluation VS Lazy Evaluation</a><br/>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Lazy-Evaluation-for-LazyList">Lazy Evaluation for LazyList</a>
 </details>
 
 <details>
