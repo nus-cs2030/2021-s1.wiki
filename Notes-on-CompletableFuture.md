@@ -1,4 +1,4 @@
-Hello, I was a bit confused when I first learned about CompletableFuture so made some note on completable future and its methods.
+Hello! I was a bit confused when I first learned about CompletableFuture so made some note on completable future and its methods.
 Hope it helps!
 
 
