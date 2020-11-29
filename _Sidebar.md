@@ -39,6 +39,7 @@
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/CS2030S-Notes-(Cheatsheet)"   target="_blank">CS2030S Notes</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/ELI5:-Optional.map-vs-Optional.flatMap" target="_blank">ELI5 Optional.map vs Optional.flatMap</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/PECS-Example-Code" target="_blank">PECS Example Code</a><br/>
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Simple-Usage-of-Lazy-Evaluation" target="_blank">Simple Usage of Lazy Evaluation</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Lazy-Evaluation-for-LazyList" target="_blank">Lazy Evaluation for LazyList</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Lazy-Evaluation-for-BinaryTree" target="_blank">Lazy Evaluation for BinaryTree</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Stream" target="_blank">Stream</a><br/>
