@@ -21,6 +21,8 @@ public static DataBase generate(int seed) throws MyOwnException {
 ```
 
 ## Basic Applications
+
+### Try-Catch Blocks
 Try-catch blocks are a basic means to handle exceptions, acting as a layered barrier for different kinds of Exceptions that can be experienced. There is also the try-catch-finally block that has an additional portion that will execute where the block is successfully computed, or an exception is caught and handled.
  
 ```
@@ -95,9 +97,10 @@ public void performSneaky() {
 }
 ```
 
+### Specialised Defined Classes
 Besides that, there could be containers that can hold such exceptions to prevent the whole code from breaking down. Two such examples would be the `Sandbox<T>` (see here) and `Optional<T>` (see here). In brief, a `Sandbox<T>` would be fed a value and would be assigned tasks to execute such as `map(Function<? super T, ? extends U> mapper)` and `flatMap(Function<? super T, ? extends Sandbox<? Extends U>> mapper)`. But if an exception arises from such computations, it will not alert the user immediately, instead, it would hold the exception and its message, and only reveals itself once the user calls or checks on it. This allows a more convenient means to trace exceptions. `Optional<T>` is not entirely an exception handler, but one should not its importance in handling `null`, which is a key player in error and exception generations. See [here](https://github.com/nus-cs2030/2021-s1/wiki/Simple-Usage-of-Sandbox) for more about `SandBox<T>` and [here](https://github.com/nus-cs2030/2021-s1/wiki/Optional) for more about `Optional<T>`.
 
-
+### Parallel Exception Handling
 When computing asynchronously, there are also means to handle exceptions. Utilising `CompletedFuture<T>`’s `handle`, `whenComplete`, and `exceptionally` methods (which are from the interface `CompletionStage<T>`), it is also able to deal with exceptions that occur in a parallel fashion.
 
 ```
