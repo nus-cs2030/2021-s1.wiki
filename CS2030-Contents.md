@@ -69,6 +69,11 @@
 </details>
 
 <details>
+<summary><strong>Recitation 11</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Simple-Usage-of-CompletableFuture">Simple Usage of CompletableFuture</a>
+</details>
+
+<details>
 <summary><strong>Lecture 13</strong></summary>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Mind-Map">Mind Map</a>
 </details>
