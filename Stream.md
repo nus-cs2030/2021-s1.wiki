@@ -459,7 +459,7 @@ From the above figure and the code, the evaluation process of the sum is (((((3 
 ```
 * `reduce()` with 3 parameters is similar to `reduce()` with 2 parameters
 * The third parameter is used to combine the calculation results of each thread under parallel evaluation
-* According to the **[Fork/Join Framework](https://github.com/HolmesJJ/NUS-CS2030S/wiki/Parallel-Stream)**, when processing asynchronous multithreading, multiple threads will execute tasks at the same time, which will inevitably produce multiple results. Then need to merger them correctly with the third parameter
+* According to the **[Fork/Join Framework](https://github.com/nus-cs2030/2021-s1/wiki/Parallel-Stream)**, when processing asynchronous multithreading, multiple threads will execute tasks at the same time, which will inevitably produce multiple results. Then need to merger them correctly with the third parameter
 ```
 IntStream.rangeClosed(1, 5).boxed().parallel().reduce(3, (a, b) -> a + b, (a, b) -> a + b);
 ```
