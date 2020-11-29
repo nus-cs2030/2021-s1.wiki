@@ -3,7 +3,7 @@ When it comes to creating large scale projects, it is likely to experience numer
 
 There are various forms of exceptions one can utilise/experience. It should be noted that an exception is a subclass of Throwable. There are 2 main groups under `Exception`; `RuntimeException` and others. `RunTimeException` happens during run-time (as the name suggests) where there are scenarios where one’s input/variable assigns creates some form of conflict where the operation cannot perform its task. One common example would be the `ArithmeticException` (which extends `RuntimeException`), where one divides some Number by zero.
 
-When it comes to other exceptions, one can define their own exceptions (by extending from the desired Exception class) or utilise those provided in the Java’s API and modify its message to provide a more meaningful message for others to decipher.
+When it comes to other exceptions, one can define their own exceptions (by extending from the desired `Exception` class) or utilise those provided in Java API ([over here](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Exception.html)) and modify its message to provide a more meaningful message for others to decipher.
 
 
 ## Throw vs Throws
