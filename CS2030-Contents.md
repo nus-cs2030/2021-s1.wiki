@@ -27,8 +27,9 @@
 </details>
 
 <details>
-<summary><strong>Lecture 5 </strong> </summary>
-
+<summary><strong>Lecture 5</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Generic">Generic</a><br/>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Generic-Type-Parameter-and-Generic-Wildcard">Generic Type Parameter and Generic Wildcard</a><br/>
 </details>
 
 <details>
