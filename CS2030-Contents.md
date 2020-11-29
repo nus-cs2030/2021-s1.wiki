@@ -22,6 +22,8 @@
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Generics-and-Variance-of-Types"   target="_blank">Generics and Variance of Types</a>
 <br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Comparable-vs-Comparator"   target="_blank">Comparable vs Comparator</a><br/>
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/PECS-(Producer-Extends-Consumer-Super)"   target="_blank">PECS-(Producer-Extends-Consumer-Super)</a><br/>
+
 </details>
 
 <details>
