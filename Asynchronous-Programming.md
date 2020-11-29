@@ -230,4 +230,4 @@ Main Thread End
 ```
 
 ### CompletableFuture
-[CompletableFuture](https://github.com/HolmesJJ/NUS-CS2030S/wiki/CompletableFuture)
+[CompletableFuture](https://github.com/nus-cs2030/2021-s1/wiki/Notes-on-CompletableFuture-2)
