@@ -67,6 +67,7 @@
 <summary><strong>Lecture 12 </strong> </summary>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Asynchronous-Programming">Asynchronous Programming</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Notes-on-CompletableFuture">Notes on CompletableFuture</a>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/nus-cs2030/2021-s1/wiki/Notes-on-CompletableFuture-2">Notes on CompletableFuture 2</a>
 </details>
 
 <details>
