@@ -40,6 +40,7 @@
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/ELI5:-Optional.map-vs-Optional.flatMap" target="_blank">ELI5 Optional.map vs Optional.flatMap</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/PECS-Example-Code" target="_blank">PECS Example Code</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Stream" target="_blank">Stream</a><br/>
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Parallel-Stream" target="_blank">Parallel Stream</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Simple-Usage-of-Stream" target="_blank">Simple Usage of Stream</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Asynchronous-Programming" target="_blank">Asynchronous Programming</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Notes-on-CompletableFuture" target="_blank">Notes on CompletableFuture</a><br/>
