@@ -11,7 +11,7 @@ Exectue very complex operations such as finding, filtering, and mapping data on 
 | Operations | Categories | Methods |
 | :----: | :----: | :----: |
 | Intermediate operations | Stateless | `unordered()`, `filter()`, `map()`, `mapToInt()`, `mapToLong()`, `mapToDouble()`, `flatMap()`, `flatMapToInt()`, `flatMapToLong()`, `flatMapToDouble()`, `peek()` |
-| Intermediate operations | Stateful | `distinct()`, `sorted()`, `sorted()`, `limit()`, `skip()` |
+| Intermediate operations | Stateful | `distinct()`, `sorted()`, `sorted(Comparator<? super T> comparator)`, `limit()`, `skip()` |
 | Terminal operations | Not short-circuiting | `forEach()`, `forEachOrdered()`, `toArray()`, `reduce()`, `collect()`, `max()`, `min()`, `count()` |
 | Terminal operations | Short-circuiting | `anyMatch()`, `allMatch()`, `noneMatch()`, `findFirst()`, `findAny()` |
 
