@@ -1,3 +1,7 @@
+To start off, CompletableFuture is based off Future API (https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/Future.html). When we talk about CompletableFuture, we use it for asynchronous programming where we promise values to be returned hence the name.
+
+Completable Javadocs API: https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/concurrent/CompletableFuture.html
+
 ### A.java
 ```
 import java.util.concurrent.CompletableFuture;
