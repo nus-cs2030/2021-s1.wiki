@@ -2,7 +2,7 @@
 A class can only inherit from one parent class, but a class can inherit from multiple interfaces. This makes interfaces a great choice if you require multiple functionalities in your class.
 
 # Things to note
-1. Interfaces cannot be instantiated and all methods in interfaces are implicitly public.
+1. Interfaces cannot be instantiated and all methods in interfaces are implicitly public and abstract.
 2. Methods in interfaces are only declared. The implementation is done in the class that inherits from the interface. 
 3. **ALL** methods declared in the interface must be implemented. 
 4. From Java 8 onward, it is possible to implement default methods in the interface.
