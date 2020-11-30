@@ -15,3 +15,11 @@
 > Tell an object what to do, rather than asking an object for data and acting on it.
 - Immutability
 > Void methods that mutate states should be avoided.
+> Declaring fields as final helps to ensure immutability
+
+# Java Memory Model
+- Stack
+> LIFO (Last In First Out) stack for storing activation records (stack frame) of method calls
+> Local primitive type variables are stored in the stack
+> References to local variables are stored in the stack, whereas their respective Objects are stored on the heap
+> Note: The method local variables not stored here until the method is being called OR during the program run
