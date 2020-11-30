@@ -1,5 +1,7 @@
 Original Discussion [Link](https://github.com/nus-cs2030/2021-s1/issues/180)
 
+Optional Javadocs API: https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Optional.html
+
 # Description
 I personally felt that the descriptions are pretty cryptic and hard to understand, so much so that it was easier for me to understand by reading OpenJDK's source code. So I hope this ELI5 might be useful for others like me.
 
