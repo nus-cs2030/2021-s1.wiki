@@ -35,4 +35,4 @@ A quick dive into Java's memory model. Something that we learnt in CS2030 is to 
 - Non-heap/Metaspace
     * Stores loaded classes & other metadata
 
-There was also discussion about it on issue : 
+There was also discussion about it on issue : https://github.com/nus-cs2030/2021-s1/issues/527#issue-752621947
