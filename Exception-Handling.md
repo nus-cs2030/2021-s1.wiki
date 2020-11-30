@@ -98,7 +98,7 @@ public void performSneaky() {
 ```
 
 ### Specialised Defined Classes
-Besides that, there could be containers that can hold such exceptions to prevent the whole code from breaking down. Two such examples would be the `Sandbox<T>` (see here) and `Optional<T>` (see here). In brief, a `Sandbox<T>` would be fed a value and would be assigned tasks to execute such as `map(Function<? super T, ? extends U> mapper)` and `flatMap(Function<? super T, ? extends Sandbox<? Extends U>> mapper)`. But if an exception arises from such computations, it will not alert the user immediately, instead, it would hold the exception and its message, and only reveals itself once the user calls or checks on it. This allows a more convenient means to trace exceptions. `Optional<T>` is not entirely an exception handler, but one should not its importance in handling `null`, which is a key player in error and exception generations. See [here](https://github.com/nus-cs2030/2021-s1/wiki/Simple-Usage-of-Sandbox) for more about `SandBox<T>` and [here](https://github.com/nus-cs2030/2021-s1/wiki/Optional) for more about `Optional<T>`.
+Besides that, there could be containers that can hold such exceptions to prevent the whole code from breaking down. Two such examples would be the `Sandbox<T>` (see here) and `Optional<T>` (see here). In brief, a `Sandbox<T>` would be fed a value and would be assigned tasks to execute such as `map(Function<? super T, ? extends U> mapper)` and `flatMap(Function<? super T, ? extends Sandbox<? Extends U>> mapper)`. But if an exception arises from such computations, it will not alert the user immediately, instead, it would hold the exception and its message, and only reveals itself once the user calls or checks on it. This allows a more convenient means to trace exceptions. `Optional<T>` is not entirely an exception handler, but one should note its importance in handling `null`, which is a key player in error and exception generations. See [here](https://github.com/nus-cs2030/2021-s1/wiki/Simple-Usage-of-Sandbox) for more about `SandBox<T>` and [here](https://github.com/nus-cs2030/2021-s1/wiki/Optional) for more about `Optional<T>`.
 
 ### Parallel Exception Handling
 When computing asynchronously, there are also means to handle exceptions. Utilising `CompletedFuture<T>`’s `handle`, `whenComplete`, and `exceptionally` methods (which are from the interface `CompletionStage<T>`), it is also able to deal with exceptions that occur in a parallel fashion.
@@ -115,8 +115,8 @@ CompletableFuture<Event> execute(double time) {
 }
 ```
 
-## Assert
-Besides dealing with exceptions head-on, one can also use `assertion`. In layman's terms, it basically acts as a means to ensure all the parameters and arguments are defined well enough for the following computation in a method. It is normally placed at the start of the method to ensure all is well, and sometimes also at the end to ensure it has done the job in a safe manner for future computations by other methods. If the parameters fail the set conditions under an assertion statement, an `AssertionError` will be thrown.
+## Assertion
+Besides dealing with exceptions head-on, one can also call upon `assert`. In layman's terms, it basically acts as a means to ensure all the parameters and arguments are defined well enough for the following computation in a method. It is normally placed at the start of the method to ensure all is well, and sometimes also at the end to ensure it has done the job in a safe manner for future computations by other methods. If the parameters fail the set conditions under an assertion statement, an `AssertionError` will be thrown. Assertions are disabled when running a java `.class` file by default. To enable it, run the java `.class` file as such: `java -ea <CLASSNAME>`
 
 ```
 public void payMeal(List<Food> consumed) {
