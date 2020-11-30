@@ -1,5 +1,7 @@
 # Definition
-Exectue very complex operations such as finding, filtering, and mapping data on the collection. In short, the Stream API provides an efficient and easy-to-use way to process data.
+Streams executes complex operations such as finding, filtering, and mapping data on the collection. In short, the Stream API provides an efficient and easy-to-use way to process data.
+
+Here is the link to stream's JAVA API: https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/stream/Stream.html
 
 ## Features:
 * It is not a data structure and will not store data.
