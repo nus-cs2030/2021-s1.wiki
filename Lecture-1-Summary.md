@@ -18,6 +18,9 @@
 > Declaring fields as final helps to ensure immutability
 
 # Java Memory Model
+A quick dive into Java's memory model. Something that we learnt in CS2030 is to understand that Primitive types get stored in the heap and references to local variable gets stored in the stack. A quick illustration:
+
+![](https://www.baeldung.com/wp-content/uploads/2018/07/java-heap-stack-diagram.png)
 - Stack
     * LIFO (Last In First Out) stack for storing activation records (stack frame) of method calls
     * Local primitive type variables are stored in the stack
