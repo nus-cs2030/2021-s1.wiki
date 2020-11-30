@@ -471,9 +471,12 @@ From the above figure, R (identity) is involved in the evaluation in each thread
 Therefore, this is the difference between sequential stream and parallel stream when using reduce()
 
 #### How to use reduce() in parallel stream correctly
-Ensure that R (identity) will not be involved in the evaluation in each thread, for example:
-* When calculating product, the R (identity) value must be set to 1.
-* When calculating sum, the R (identity) value must be set to 0.
+* Function is associative, , for example:
+    * (x ∗ y) ∗ z = x ∗ (y ∗ z)
+    * (x + y) + z = x + (y + z)
+* Ensure that R (identity) will not be involved in the evaluation in each thread, for example:
+    * When calculating product, the R (identity) value must be set to 1.
+    * When calculating sum, the R (identity) value must be set to 0.
 
 #### Example: 
 ```
