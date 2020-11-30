@@ -69,3 +69,26 @@ Output:
     pig flying
     dog flying
 ```
+
+
+
+Let's practice! (read aboout PECS first maybe)
+Take A<: I, where A is a subclass of I where I is a interface. 
+
+Will is I i = new A(); be something possible to create? Go figure!
+
+Ans: yes.
+```
+jshell> interface I {}
+|  created interface I
+
+jshell> class A implements I { A(){} }
+|  created class A
+
+jshell> I newthing = new A();
+newthing ==> A@27fa135a
+```
+
+- Think about it this way:
+  - Even though we learned that an interface is purely abstract, and we are not able to create concrete methods or instance variables. BUT as seen above, we are able to create a new object of type I interface. We can think about this in the context of Instruments. If instruments is a category, you can take A() in as a type of instrument. For example, a trumpet. This trumpet is able to initialise to become A() which is a type of instrument.
+
