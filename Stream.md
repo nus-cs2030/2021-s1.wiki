@@ -6,7 +6,7 @@ Exectue very complex operations such as finding, filtering, and mapping data on 
 * The original data source will not be modified, it will save the data to another object after the operation.
 * Lazy evaluation. In the intermediate processing process, the stream only records the operation, and will not execute it immediately. The actual evaluation will not be exectued until the terminal operation is executed.
 
-# Detail Introdction
+# Detail Introduction
 ## Classification
 | Operations | Categories | Methods |
 | :----: | :----: | :----: |
