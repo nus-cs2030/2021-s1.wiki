@@ -1,4 +1,4 @@
-## Let's make a small experiment :)
+## Here's some small little experiment you can try out~
 
         Function<Integer, Integer> multiply = x -> x * x;
         Function<Integer, Integer> add = x -> x + x; 
