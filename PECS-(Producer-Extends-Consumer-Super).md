@@ -27,3 +27,8 @@ Imagine here are some “Queen” chess pieces, which is ```List<? extends Chess
       - The reasoning is that a Collection<? extends Thing> could hold any subtype of Thing, and thus each element will behave as a Thing when you perform your operation. (You actually cannot add anything to a Collection<? extends Thing>, because you cannot know at runtime which specific subtype of Thing the collection holds.)
 
 More Information: https://stackoverflow.com/questions/2723397/what-is-pecs-producer-extends-consumer-super
+
+There were a few meaningful discussions about PECS regarding practice papers: 
+https://github.com/nus-cs2030/2021-s1/issues/544
+https://github.com/nus-cs2030/2021-s1/issues/464
+This is great practice for finals!
