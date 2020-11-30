@@ -85,6 +85,3 @@ class Example {
 
 
 ***
-There were a few meaningful discussions about PECS regarding practice papers: 
-https://github.com/nus-cs2030/2021-s1/issues/544
-https://github.com/nus-cs2030/2021-s1/issues/464
