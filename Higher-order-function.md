@@ -7,7 +7,7 @@
                 return a.getName().compareTo(b.getName());
             }
         }
-        PriorityQueue<Person> pq = new PriorityQueue<>(new PersonComparator()); ``
+        PriorityQueue<Person> pq = new PriorityQueue<>(new PersonComparator()); 
 ## Anonymous class
         PriorityQueue<Person> pq = new PriorityQueue<>(new Comparator<Person>() { 
             @Override
