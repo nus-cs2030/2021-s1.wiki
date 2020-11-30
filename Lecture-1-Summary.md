@@ -23,3 +23,10 @@
 > Local primitive type variables are stored in the stack
 > References to local variables are stored in the stack, whereas their respective Objects are stored on the heap
 > Note: The method local variables not stored here until the method is being called OR during the program run
+- Heap
+> Stores Java Objects upon invoking new
+> Garbage collection when the variables are no longer used or referenced is done here (freeing up memory space by removing unused variables)
+> Stack items (e.g. method variables) refer to objects on the heap
+> Primitive reference types are stored here as well (e.g. Double, Integer, Character, etc.)
+- Non-heap/Metaspace
+> Stores loaded classes & other metadata
