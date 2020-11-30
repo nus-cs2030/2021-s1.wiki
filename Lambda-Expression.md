@@ -5,7 +5,7 @@ Lambda expression is also called **anonymous function**, usually contain 4 parts
 * Internal variables
 * External variables
 
-eg of lamda expression x -> x + n. The first x is the argument taken in. It does not necessarily be x! It could be y ,z, potato.. anything! Moving on to the -> x + n. The inner x would refer to a bounded variable whereas n will be a free variable. 
+Example of a lambda expression: x -> x + n. The first x is the argument taken in. It does not necessarily be x! It could be y ,z, potato.. anything! Moving on to the -> x + n. The inner x would refer to a bounded variable whereas n will be a free variable. 
 
 ```
 Function<Integer, Integer> addN(int n /* final External variable */) {
