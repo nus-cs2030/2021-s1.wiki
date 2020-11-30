@@ -48,8 +48,8 @@
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Method-Reference" target="_blank">Method Reference</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Functional-Interfaces-2" target="_blank">Functional Interfaces 2</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Simple-Usage-of-Sandbox" target="_blank">Simple Usage of Sandbox</a><br/>
-<a href="https://github.com/nus-cs2030/2021-s1/wiki/Associative-but-not-commutative" target="_blank">Simple Usage of Sandbox</a><br/>
-<a href="https://github.com/nus-cs2030/2021-s1/wiki/Higher-order-function" target="_blank">Simple Usage of Sandbox</a><br/>
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Associative-but-not-commutative" target="_blank">Associative-but-not-commutative</a><br/>
+<a href="https://github.com/nus-cs2030/2021-s1/wiki/Higher-order-function" target="_blank">Higher Order function</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Functional-Programming" target="_blank">Functional Programming</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Calculator-With-Functor" target="_blank">Calculator With Functor</a><br/>
 <a href="https://github.com/nus-cs2030/2021-s1/wiki/Eager-Evaluation-VS-Lazy-Evaluation" target="_blank">Eager Evaluation VS Lazy Evaluation</a><br/>
