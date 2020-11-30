@@ -13,7 +13,7 @@
 1. Type Inference 
 * Inferring the type of a variable whose types are not defined. 
 2. Type Erasure 
-* Replacing a type parameter of generics with either Object or its Bond.
+* Replacing a type parameter of generics with either Object or its Bound.
 
 **What happens during Run Time in Java?**
 1. Type Checking
