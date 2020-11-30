@@ -28,7 +28,6 @@ Imagine here are some “Queen” chess pieces, which is ```List<? extends Chess
 
 More Information: https://stackoverflow.com/questions/2723397/what-is-pecs-producer-extends-consumer-super
 
-There were a few meaningful discussions about PECS regarding practice papers: 
-https://github.com/nus-cs2030/2021-s1/issues/544
-https://github.com/nus-cs2030/2021-s1/issues/464
-This is great practice for finals!
+Great practice for finals! There were a few meaningful discussions about PECS regarding practice papers: 
+- https://github.com/nus-cs2030/2021-s1/issues/544
+- https://github.com/nus-cs2030/2021-s1/issues/464
