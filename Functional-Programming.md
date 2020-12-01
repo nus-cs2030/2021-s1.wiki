@@ -11,6 +11,7 @@ The interactions with the **external environment** of the function are **all sid
 * **Cannot** use `Random()` (**same input** will get **different output**)
 * **Cannot** send http request
 * Change the variables outside the function **cannot** affect the function
+* Always return a value (a void function is therefore not pure)
 
 # Functor
 A functor is a **Generic Type** that contains a thing (also known as payload), and provides a **Constructor** (`make()`, also known as `of()`), and a `map()` method that transforms the payload.
